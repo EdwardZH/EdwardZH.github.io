@@ -31,5 +31,11 @@
     <a class="chip" href="https://neuir.github.io" target="_blank" rel="noopener">Lab</a>
   </div>
 
-  <p class="hero-meta">Google Scholar metrics refreshed <span data-gs="updated" data-date="{{ s.updated }}">{{ s.updated }}</span></p>
+  <div class="hero-foot">
+    <p class="hero-meta">Google Scholar metrics refreshed <span data-gs="updated" data-date="{{ s.updated }}">{{ s.updated }}</span></p>
+    <figure class="hero-spark" data-history="{{ '/assets/data/scholar_history.json' | relative_url }}" hidden>
+      <svg id="gs-spark" viewBox="0 0 250 46" preserveAspectRatio="none" aria-hidden="true" focusable="false"></svg>
+      <figcaption id="gs-spark-caption"></figcaption>
+    </figure>
+  </div>
 </section>

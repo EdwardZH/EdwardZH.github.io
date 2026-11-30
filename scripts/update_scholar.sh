@@ -6,4 +6,4 @@ cd "$(dirname "$0")/.."
 cd google_scholar_crawler
 GOOGLE_SCHOLAR_ID="${GOOGLE_SCHOLAR_ID:-4vrZRk0AAAAJ}" WRITE_SITE_DATA=1 python3 main.py
 cd ..
-git diff --stat -- _data/scholar.yml
+git diff --stat -- _data/scholar.yml assets/data/scholar_history.json

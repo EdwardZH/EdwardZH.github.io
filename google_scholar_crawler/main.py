@@ -1,14 +1,16 @@
 #!/usr/bin/env python3
 """Fetch Google Scholar metrics for the homepage.
 
-Writes three files under results/:
+Writes three files under google_scholar_crawler/results/:
   gs_data.json            compact metrics plus identity (what the homepage reads)
   gs_data_shieldsio.json  shields.io endpoint format (kept for the legacy badge)
   gs_stats.json           same payload, explicit name for new consumers
 
-Set WRITE_SITE_DATA=1 to also refresh _data/scholar.yml in the repository.
-Exits non-zero when Scholar cannot be read, so the scheduled job fails loudly
-instead of silently keeping stale numbers.
+Set WRITE_SITE_DATA=1 to also refresh _data/scholar.yml and append today's point
+to assets/data/scholar_history.json (the sparkline on the homepage).
+
+When Scholar cannot be read the script prints a ::warning:: and still exits 0, so
+the scheduled job keeps yesterday's numbers instead of turning red every day.
 """
 
 import json
@@ -30,6 +32,40 @@ HEADERS = {
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
     "Accept-Language": "en-US,en;q=0.9",
 }
+
+# 路径全部锚定到仓库根目录，无论是从仓库根还是从 google_scholar_crawler/ 里调用都能跑。
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+RESULTS = os.path.join(HERE, "results")
+SITE_DATA = os.path.join(ROOT, "_data", "scholar.yml")
+HISTORY = os.path.join(ROOT, "assets", "data", "scholar_history.json")
+
+
+def update_history(citations, day):
+    """把当天引用数写进历史序列，供首页 sparkline 使用。"""
+    try:
+        with open(HISTORY, encoding="utf-8") as handle:
+            points = json.load(handle)
+        if not isinstance(points, list):
+            points = []
+    except (OSError, ValueError):
+        points = []
+
+    points = [
+        {"date": str(point.get("date", ""))[:10], "citations": int(point.get("citations", 0))}
+        for point in points
+        if isinstance(point, dict) and point.get("date")
+    ]
+    points = [point for point in points if point["date"] != day]
+    points.append({"date": day, "citations": citations})
+    points.sort(key=lambda point: point["date"])
+    # 只保留最近两年，文件不会无限增长。
+    points = points[-730:]
+
+    os.makedirs(os.path.dirname(HISTORY), exist_ok=True)
+    with open(HISTORY, "w", encoding="utf-8") as handle:
+        json.dump(points, handle, ensure_ascii=False, indent=2)
+        handle.write("\n")
 
 
 def fetch(url, attempts=3):
@@ -84,24 +120,27 @@ def main():
         "updated": now,
     }
 
-    os.makedirs("results", exist_ok=True)
-    with open("results/gs_data.json", "w", encoding="utf-8") as handle:
+    os.makedirs(RESULTS, exist_ok=True)
+    with open(os.path.join(RESULTS, "gs_data.json"), "w", encoding="utf-8") as handle:
         json.dump(payload, handle, ensure_ascii=False, indent=2)
-    with open("results/gs_stats.json", "w", encoding="utf-8") as handle:
+    with open(os.path.join(RESULTS, "gs_stats.json"), "w", encoding="utf-8") as handle:
         json.dump(payload, handle, ensure_ascii=False)
-    with open("results/gs_data_shieldsio.json", "w", encoding="utf-8") as handle:
+    with open(os.path.join(RESULTS, "gs_data_shieldsio.json"), "w", encoding="utf-8") as handle:
         json.dump({"schemaVersion": 1, "label": "citations", "message": str(metrics["citedby"])}, handle)
 
     if os.environ.get("WRITE_SITE_DATA") == "1":
-        with open(os.path.join("..", "_data", "scholar.yml"), "w", encoding="utf-8") as handle:
+        today = now[:10]
+        os.makedirs(os.path.dirname(SITE_DATA), exist_ok=True)
+        with open(SITE_DATA, "w", encoding="utf-8") as handle:
             handle.write(
                 "# 首页顶部的学术指标。google_scholar_crawler 每天自动改写这个文件；\n"
                 "# 页面若拿不到线上 JSON，就用这里的数字兜底。\n"
                 f"citations: {metrics['citedby']}\n"
                 f"hindex: {metrics['hindex']}\n"
                 f"i10index: {metrics['i10index']}\n"
-                f'updated: "{now[:10]}"\n'
+                f'updated: "{today}"\n'
             )
+        update_history(metrics["citedby"], today)
 
     print(
         f"{metrics['name']}: {metrics['citedby']} citations, "

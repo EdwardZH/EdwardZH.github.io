@@ -33,13 +33,13 @@ jobs:
 
       - name: Commit refreshed numbers to main
         run: |
-          if git diff --quiet -- _data/scholar.yml; then
+          if git diff --quiet -- _data/scholar.yml assets/data/scholar_history.json; then
             echo "Metrics unchanged, nothing to commit."
             exit 0
           fi
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add _data/scholar.yml
+          git add _data/scholar.yml assets/data/scholar_history.json
           git commit -m "Refresh Google Scholar metrics"
           git push origin HEAD:main
 

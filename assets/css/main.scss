@@ -213,28 +213,11 @@ h1:before, .anchor:before {
     }
 }
 
-.pub-meta {
-    display: block;
-    margin-top: .15em;
-    font-size: .84em;
-    color: $gray;
-    line-height: 1.5;
-}
-
 .pub-authors b {
     color: $text-color;
 }
 
-.pub-venue {
-    font-style: italic;
-
-    &:before {
-        content: "·";
-        margin: 0 .45em;
-        font-style: normal;
-        color: $light-gray;
-    }
-}
+/* .pub-meta / .pub-venue 的排版统一在 _sass/_home.scss 里维护，避免两处规则互相覆盖。 */
 
 .pub-back {
     margin: 2.6em 0 1em;
@@ -255,15 +238,3 @@ h1:before, .anchor:before {
     }
 }
 
-.pub-cites {
-    font-style: normal;
-    font-size: .92em;
-    color: $light-gray;
-    white-space: nowrap;
-
-    &:before {
-        content: "·";
-        margin: 0 .45em;
-        color: $light-gray;
-    }
-}

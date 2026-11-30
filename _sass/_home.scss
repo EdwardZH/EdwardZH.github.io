@@ -4,6 +4,7 @@
 
 .pub-list {
   > li {
+    position: relative;
     margin-bottom: .5rem;
     padding: .8rem .95rem;
     border: 1px solid #e9eef5;
@@ -29,8 +30,127 @@
   color: #0b1220;
 }
 
+/* 会议家族配色：徽章与卡片底部热度条共用 --pub-accent */
+.pub-list > li[data-venue^="ACL"]     { --pub-accent: #b3261e; }
+.pub-list > li[data-venue^="EMNLP"]   { --pub-accent: #6f2dbd; }
+.pub-list > li[data-venue^="NAACL"]   { --pub-accent: #0b6e4f; }
+.pub-list > li[data-venue^="EACL"]    { --pub-accent: #0e7490; }
+.pub-list > li[data-venue^="COLING"]  { --pub-accent: #475569; }
+.pub-list > li[data-venue^="NeurIPS"] { --pub-accent: #1d4ed8; }
+.pub-list > li[data-venue^="ICLR"]    { --pub-accent: #047857; }
+.pub-list > li[data-venue^="ICML"]    { --pub-accent: #c2410c; }
+.pub-list > li[data-venue^="AAAI"]    { --pub-accent: #b45309; }
+.pub-list > li[data-venue^="IJCAI"]   { --pub-accent: #4338ca; }
+.pub-list > li[data-venue^="SIGIR"]   { --pub-accent: #be185d; }
+.pub-list > li[data-venue^="CIKM"]    { --pub-accent: #0f766e; }
+.pub-list > li[data-venue^="WSDM"]    { --pub-accent: #0369a1; }
+.pub-list > li[data-venue^="KDD"]     { --pub-accent: #a21caf; }
+.pub-list > li[data-venue^="WWW"]     { --pub-accent: #0c4a6e; }
+.pub-list > li[data-venue^="TACL"]    { --pub-accent: #334155; }
+.pub-list > li[data-venue^="TOIS"]    { --pub-accent: #334155; }
+.pub-list > li[data-venue^="NLPCC"]   { --pub-accent: #0d9488; }
+.pub-list > li[data-venue^="arXiv"]   { --pub-accent: #64748b; }
+
+.pub-meta {
+  display: block;
+  margin-top: .15em;
+  font-size: .84em;
+  line-height: 1.6;
+  color: #7a8288;
+}
+
 .pub-venue {
   color: #475569;
+  font-style: italic;
+
+  &::before {
+    content: "·";
+    margin: 0 .45em;
+    font-style: normal;
+    color: #b8c0c8;
+  }
+}
+
+/* meta 行：首页精选卡片才有会议标签，作者靠左、标签贴右；标签太长自己换行 */
+.pub-meta--tagged {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .2rem .8rem;
+}
+
+.pub-meta--tagged .pub-authors {
+  flex: 1 1 16rem;
+  min-width: 0;
+}
+
+.pub-cites {
+  flex: 0 0 auto;
+  font-size: .92em;
+  font-style: normal;
+  color: #64748b;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.pub-venue--tag {
+  font-style: normal;
+  display: inline-flex;
+  align-items: center;
+  margin-left: auto;
+  padding: .05rem .46rem;
+  border-radius: 999px;
+  background: #fff;
+  box-shadow: inset 0 0 0 1px var(--pub-accent, #475569);
+  font-size: .68rem;
+  font-weight: 600;
+  letter-spacing: .02em;
+  line-height: 1.55;
+  color: var(--pub-accent, #475569);
+  white-space: nowrap;
+
+  &::before {
+    content: none;
+  }
+}
+
+/* 窄屏：作者独占一行，引用数与会议标签落到下一行 */
+@media screen and (max-width: 640px) {
+  .pub-meta--tagged {
+    gap: .3rem .4rem;
+  }
+
+  .pub-meta--tagged .pub-authors {
+    flex: 1 1 100%;
+  }
+}
+
+/* 引用热度条：组内最高被引为满格，只放在首页精选卡片上 */
+.pub-heat {
+  position: relative;
+  display: block;
+  height: 3px;
+  margin-top: .55rem;
+  border-radius: 999px;
+  background: #eef2f7;
+  overflow: hidden;
+
+  &::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: var(--heat, 0%);
+    border-radius: inherit;
+    background: var(--pub-accent, #475569);
+    opacity: .65;
+    transition: opacity .18s ease;
+  }
+}
+
+.pub-list > li:hover .pub-heat::after {
+  opacity: 1;
 }
 
 .pub-link {
@@ -193,9 +313,45 @@
     position: relative;
     z-index: 1;
     margin: .85rem 0 0;
+    line-height: 1.4;
     font-size: .72rem;
     letter-spacing: .02em;
     color: #94a3b8;
+  }
+
+  .hero-foot {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1.2rem;
+    margin-top: .55rem;
+  }
+
+  .hero-spark {
+    flex: 0 1 250px;
+    margin: 0;
+    text-align: right;
+
+    svg {
+      display: block;
+      width: 100%;
+      height: 46px;
+      overflow: visible;
+    }
+
+    figcaption {
+      margin-top: .1rem;
+      font-size: .68rem;
+      letter-spacing: .02em;
+      color: #94a3b8;
+      font-variant-numeric: tabular-nums;
+    }
+
+    &:empty {
+      display: none;
+    }
   }
 
   /* Section headings ------------------------------------------------------ */
@@ -312,6 +468,21 @@
 
     .stat {
       flex: 1 1 44%;
+    }
+
+    .hero-foot {
+      flex-direction: column;
+      align-items: stretch;
+      gap: .5rem;
+    }
+
+    .hero-spark {
+      flex: 1 1 auto;
+      text-align: left;
+
+      svg {
+        height: 40px;
+      }
     }
   }
 }
