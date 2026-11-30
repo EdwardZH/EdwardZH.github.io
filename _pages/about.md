@@ -22,6 +22,7 @@ Zhenghao Liu (刘正皓), Associate Professor of Northeastern University, is a v
 I work with Ge Yu (<a href="https://scholar.google.com/citations?user=HClMOmUAAAAJ" target="_blank">于戈</a>) and Yu Gu (<a href="https://scholar.google.com/citations?user=IDYbTZwAAAAJ" target="_blank">谷峪</a>). I also collaborate with Zhiyuan Liu (<a href="https://scholar.google.com/citations?user=dT0v5u0AAAAJ" target="_blank">刘知远</a>), Chenyan Xiong (<a href="https://scholar.google.com/citations?user=E9BaEBYAAAAJ" target="_blank">熊辰炎</a>), Shuo Wang (<a href="https://scholar.google.com/citations?user=5vm5yAMAAAAJ" target="_blank">王硕</a>), Yukun Yan (<a href="https://scholar.google.com/citations?user=B88nSvIAAAAJ" target="_blank">闫宇坤</a>), Shi Yu (<a href="https://scholar.google.com/citations?user=xcMVPTgAAAAJ" target="_blank">于是</a>), Liner Yang (<a href="https://scholar.google.com/citations?user=mupyk1sAAAAJ" target="_blank">杨麟儿</a>), and Zulong Chen (<a href="https://scholar.google.com/citations?user=nUVmSqUAAAAJ" target="_blank">陈祖龙</a>) from Tsinghua University, Carnegie Mellon University, Beijing Language and Culture University, and Alibaba closely. I have published more than 90 papers at the top international AI conferences with total <a href='https://scholar.google.com/citations?user=4vrZRk0AAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>. 
 
 # 🔥 News
+- *2026.10*: &nbsp;🎉 <a href="https://staffdeck.openbmb.cn/" target="_blank">StaffDeck 1.0.0-preview</a> — our enterprise digital-employee platform — is now open source! Check the <a href="https://mp.weixin.qq.com/s/grtBRNtN5vIpaVwKl8vaeQ" target="_blank">release note</a>.
 - *2026.07*: &nbsp; Our group and ModelBest jointly established the Data Intelligence Joint Laboratory to advance collaborative research and innovation in artificial intelligence and data intelligence technologies!
 - *2025.10*: &nbsp; Our paper has been awarded the Best Paper Award at the 2025 International Conference on Advanced Data Mining and Applications (ADMA 2025)! 🏆 
 - *2025.06*: &nbsp; Our work (ParamMute) received the Highlight Poster Award 🏆 at YSSNLP 2025! Congratulations! 🎉
@@ -42,9 +43,24 @@ I work with Ge Yu (<a href="https://scholar.google.com/citations?user=HClMOmUAAA
 <strong>→ <a href="/publications/">Full publication list (2017–2026)</a></strong>
 
 # 💬 Invited Talks
+- *2026.08*, "Efficient Knowledge Organization, Reasoning and Utilization for Trustworthy Agents". The 21st Summer School and Frontier Technology Workshop of the Chinese Information Processing Society of China (CIPS), Beijing.
+- *2026.08*, "Efficient Knowledge Organization and Utilization for Knowledge-Intensive Agents". The 10th AI+ R&D Digital Summit (AiDD 2026), Beijing.
+- *2026.07*, "Multimodal Knowledge Representation and Utilization for Boosting Agent Productivity". CCF Advanced Disciplines Lecture (ADL 171) on Frontier Agent Technologies for Productivity Transformation, Beijing.
+- *2025.12*, "Building and Optimizing Retrieval-Augmented Agents for Enhancing the Knowledge Ability of LLMs". The 2nd China Data Conference (ChinaData 2025), Guiyang.
+- *2025.09*, "Building and Optimizing Knowledge-Intensive Agents for Retrieval-Augmented Generation". The 21st China Conference on Machine Translation (CCMT 2025), Lanzhou.
+- *2024.08*, "Towards Autonomous Knowledge Learning and Reasoning Enhancement for Large Language Models". China National Computer Congress (CNCC 2024), Hengdian.
+- *2024.08*, "Knowledge Search and Denoising for Retrieval-Augmented Modeling with Large Language Models". The 21st CCF Conference on Information Systems and Applications (WISA 2024), Yinchuan.
+- *2024.08*, "MARVEL: Unlocking the Multi-Modal Capability of Dense Retrieval via Visual Module Plugin". ACL 2024 (contributed talk), Bangkok.
 - *2024.08*, "Introduction to Large Language Models". THUNLP-OpenBMB Summer Course [<A href="https://nlp.csai.tsinghua.edu.cn/summer_class/">link</A>].
-- *2023.08*, "Semantic Matching based Retrieval for Multimodal Documents". The 17th China Conference on Knowledge Graph and Semantic Computing (CCKS 2023) [<A href="./slides/CCKS2023.pdf" target="_blank">slides</A>].
-- *2021.04*, "From Exact Matching to Semantic Matching: Using neural models for ranking". Hong Kong University of Science and Technology (HKUST) [<A href="./slides/hkust_neuir.pdf" target="_blank">slides</A>].
+- *2023.08*, "Semantic Matching based Retrieval for Multimodal Documents". The 17th China Conference on Knowledge Graph and Semantic Computing (CCKS 2023), Shenyang [<A href="./slides/CCKS2023.pdf" target="_blank">slides</A>].
+- *2021.04*, "From Exact Matching to Semantic Matching: Using neural models for ranking". Hong Kong University of Science and Technology (HKUST), Hong Kong [<A href="./slides/hkust_neuir.pdf" target="_blank">slides</A>].
+
+
+# 🚀 Open Source
+
+- **<a href="https://github.com/OpenBMB/UltraRAG" target="_blank">UltraRAG</a>** &nbsp;<em>(5.7k+ GitHub stars, once No.2 on GitHub global trending)</em>: the first retrieval-augmented generation framework built on the Model Context Protocol (MCP). It provides modular pipelines for LLM knowledge-base construction and intelligent question-answering system development, and serves as the infrastructure for building knowledge-intensive agents.
+- **<a href="https://staffdeck.openbmb.cn/" target="_blank">StaffDeck</a>** &nbsp;<em>(open-sourced, v1.0.0-preview)</em>: an enterprise-grade digital-employee platform from OpenBMB. Built on the Harness v3 execution kernel, it assembles digital employees from eight modules — roles, SOPs, knowledge/skills/tools, collaboration, channel access, execution engine, governance and unified permissions — and supports web, CLI and open APIs with asynchronous long-running tasks and traceable execution. [<A href="https://github.com/OpenBMB/StaffDeck" target="_blank">code</A>&nbsp;&nbsp;<A href="https://mp.weixin.qq.com/s/grtBRNtN5vIpaVwKl8vaeQ" target="_blank">announcement</A>]
+
 
 # 🧑‍🎨 Academic Services
 - Session Chair of ACL 2024, MLNLP 2022-2024.
