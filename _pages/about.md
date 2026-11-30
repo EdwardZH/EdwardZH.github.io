@@ -43,6 +43,7 @@ I work with Ge Yu (<a href="https://scholar.google.com/citations?user=HClMOmUAAA
 <strong>→ <a href="/publications/">Full publication list (2017–2026)</a></strong>
 
 # 💬 Invited Talks
+- *2026.11*, "Trustworthy Reasoning of Large Language Models for the Legal Domain". The 14th China National Conference on Social Media Processing (SMP 2026), Legal Intelligence Forum, Beijing [<A href="https://mp.weixin.qq.com/s/XRB9QL5L-90XNoCzhxnhDg" target="_blank">link</A>].
 - *2026.08*, "Efficient Knowledge Organization, Reasoning and Utilization for Trustworthy Agents". The 21st Summer School and Frontier Technology Workshop of the Chinese Information Processing Society of China (CIPS), Beijing.
 - *2026.08*, "Efficient Knowledge Organization and Utilization for Knowledge-Intensive Agents". The 10th AI+ R&D Digital Summit (AiDD 2026), Beijing.
 - *2026.07*, "Multimodal Knowledge Representation and Utilization for Boosting Agent Productivity". CCF Advanced Disciplines Lecture (ADL 171) on Frontier Agent Technologies for Productivity Transformation, Beijing.
