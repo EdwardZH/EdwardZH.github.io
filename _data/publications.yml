@@ -9,6 +9,7 @@
   links:
     - name: "pdf"
       url: "https://www.sciencedirect.com/science/article/pii/S2666651026000033"
+  selected: true
 
 - year: 2026
   title: "LISRec: Modeling User Preferences with Learned Item Shortcuts for Sequential Recommendation"
