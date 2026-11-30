@@ -14,18 +14,11 @@
 {%- if include.by_cites -%}
 
 {%- assign sel = pubs | where: "selected", true | sort: "cites" | reverse -%}
-{%- assign top = sel | map: "cites" | compact | sort | last -%}
 <ul class="pub-list pub-list-flat">
   {%- for p in sel %}
-  {%- assign c = p.cites | plus: 0 %}
   <li data-venue="{{ p.venue | escape }}">
     <span class="pub-line"><span class="pub-title">{{ p.title }}</span>{% for l in p.links %}<a class="pub-link" href="{{ l.url }}" target="_blank">{{ l.name }}</a>{% endfor %}</span>
-    <span class="pub-meta pub-meta--tagged"><span class="pub-authors">{{ p.authors }}</span>{% if c > 0 %}<span class="pub-cites">{{ c }} citations</span>{% endif %}<span class="pub-venue pub-venue--tag">{{ p.venue }}</span></span>
-    {%- if c > 0 and top > 0 %}
-    {%- assign pct = c | times: 100.0 | divided_by: top %}
-    {%- if pct < 4 %}{% assign pct = 4 %}{% endif %}
-    <span class="pub-heat" style="--heat: {{ pct | round: 1 }}%" aria-hidden="true"></span>
-    {%- endif %}
+    <span class="pub-meta pub-meta--tagged"><span class="pub-authors">{{ p.authors }}</span><span class="pub-venue pub-venue--tag">{{ p.venue }}</span></span>
   </li>
   {%- endfor %}
 </ul>
@@ -44,21 +37,14 @@
   {%- if include.selected -%}
     {%- assign entries = entries | where: "selected", true -%}
   {%- endif -%}
-  {%- assign top = entries | map: "cites" | compact | sort | last -%}
   {%- if entries.size > 0 %}
 
 <h3 class="pub-year" id="pub-{{ y }}">{{ y }}</h3>
 <ul class="pub-list">
   {%- for p in entries %}
-  {%- assign c = p.cites | plus: 0 %}
   <li data-venue="{{ p.venue | escape }}">
     <span class="pub-line"><span class="pub-title">{{ p.title }}</span>{% for l in p.links %}<a class="pub-link" href="{{ l.url }}" target="_blank">{{ l.name }}</a>{% endfor %}</span>
-    <span class="pub-meta{% if include.selected %} pub-meta--tagged{% endif %}"><span class="pub-authors">{{ p.authors }}</span>{% if include.selected and c > 0 %}<span class="pub-cites">{{ c }} citations</span>{% endif %}<span class="pub-venue{% if include.selected %} pub-venue--tag{% endif %}">{{ p.venue }}</span></span>
-    {%- if include.selected and c > 0 and top > 0 %}
-    {%- assign pct = c | times: 100.0 | divided_by: top %}
-    {%- if pct < 4 %}{% assign pct = 4 %}{% endif %}
-    <span class="pub-heat" style="--heat: {{ pct | round: 1 }}%" aria-hidden="true"></span>
-    {%- endif %}
+    <span class="pub-meta{% if include.selected %} pub-meta--tagged{% endif %}"><span class="pub-authors">{{ p.authors }}</span><span class="pub-venue{% if include.selected %} pub-venue--tag{% endif %}">{{ p.venue }}</span></span>
   </li>
   {%- endfor %}
 </ul>

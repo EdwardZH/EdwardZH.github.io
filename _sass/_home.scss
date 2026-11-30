@@ -1,3 +1,16 @@
+/* 首页 hero 已经承担姓名与职位，侧栏只保留头像与联系方式，避免左右重复 */
+.page-home {
+  .author__name,
+  .author__bio,
+  .author__tagline {
+    display: none;
+  }
+
+  .author__urls-wrapper {
+    margin-top: .4rem;
+  }
+}
+
 /* ==========================================================================
    Publication cards (homepage + full list)
    ========================================================================== */
@@ -84,14 +97,6 @@
   min-width: 0;
 }
 
-.pub-cites {
-  flex: 0 0 auto;
-  font-size: .92em;
-  font-style: normal;
-  color: #64748b;
-  font-variant-numeric: tabular-nums;
-  white-space: nowrap;
-}
 
 .pub-venue--tag {
   font-style: normal;
@@ -124,49 +129,6 @@
     flex: 1 1 100%;
   }
 }
-
-/* 引用热度条：组内最高被引为满格，只放在首页精选卡片上 */
-.pub-heat {
-  position: relative;
-  display: block;
-  height: 3px;
-  margin-top: .55rem;
-  border-radius: 999px;
-  background: #eef2f7;
-  overflow: hidden;
-
-  &::after {
-    content: "";
-    position: absolute;
-    top: 0;
-    bottom: 0;
-    left: 0;
-    width: var(--heat, 0%);
-    border-radius: inherit;
-    background: var(--pub-accent, #475569);
-    opacity: .65;
-    transition: opacity .18s ease;
-  }
-}
-
-.pub-list > li:hover .pub-heat::after {
-  opacity: 1;
-}
-
-.pub-link {
-  border-color: #dbe5ef;
-  color: #475569;
-
-  &:hover,
-  &:focus {
-    border-color: #0f766e;
-    color: #0f766e;
-  }
-}
-
-/* ==========================================================================
-   Homepage: hero, section rhythm, news timeline, publication cards
-   ========================================================================== */
 
 .home {
   color: #1e293b;
