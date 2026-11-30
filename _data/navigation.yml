@@ -4,19 +4,19 @@ main:
     url: "/#about-me"
 
   - title: "News"
-    url: "/#-news"
+    url: "/#news"
 
   - title: "Education"
-    url: "/#-education-and-employment-history"
+    url: "/#education-and-employment-history"
 
   - title: "Publications"
     url: "/publications/"
 
   - title: "Invited Talks"
-    url: "/#-invited-talks"
+    url: "/#invited-talks"
 
   - title: "Academic Services"
-    url: "/#-academic-services"
+    url: "/#academic-services"
 
   - title: "Open Source"
-    url: "/#-open-source"
+    url: "/#open-source"

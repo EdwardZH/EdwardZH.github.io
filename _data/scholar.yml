@@ -1,0 +1,6 @@
+# 首页顶部的学术指标。google_scholar_crawler 每天自动改写这个文件；
+# 页面若拿不到线上 JSON，就用这里的数字兜底。
+citations: 5552
+hindex: 31
+i10index: 65
+updated: "2026-12-01"

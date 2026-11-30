@@ -1,0 +1,323 @@
+/* ==========================================================================
+   Publication cards (homepage + full list)
+   ========================================================================== */
+
+.pub-list {
+  > li {
+    margin-bottom: .5rem;
+    padding: .8rem .95rem;
+    border: 1px solid #e9eef5;
+    border-radius: 12px;
+    background: #fff;
+    transition: transform .16s ease, box-shadow .16s ease, border-color .16s ease;
+
+    &:hover {
+      transform: translateY(-1px);
+      border-color: #cfe8e3;
+      box-shadow: 0 18px 32px -28px rgba(15, 23, 42, .65);
+    }
+  }
+}
+
+.pub-year {
+  margin: 1.9rem 0 .65rem;
+  padding-left: .7rem;
+  border-left: 3px solid #0f766e;
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: .06em;
+  color: #0b1220;
+}
+
+.pub-venue {
+  color: #475569;
+}
+
+.pub-link {
+  border-color: #dbe5ef;
+  color: #475569;
+
+  &:hover,
+  &:focus {
+    border-color: #0f766e;
+    color: #0f766e;
+  }
+}
+
+/* ==========================================================================
+   Homepage: hero, section rhythm, news timeline, publication cards
+   ========================================================================== */
+
+.home {
+  color: #1e293b;
+
+  .hero {
+    position: relative;
+    overflow: hidden;
+    margin: 0 0 2.4rem;
+    padding: 2.5rem 2.4rem 2rem;
+    border: 1px solid #e4ebf3;
+    border-radius: 18px;
+    background:
+      radial-gradient(760px 320px at 8% -20%, rgba(191, 219, 254, .75), transparent 62%),
+      radial-gradient(680px 300px at 92% -10%, rgba(204, 251, 241, .8), transparent 60%),
+      linear-gradient(180deg, #ffffff 0%, #f7fafc 100%);
+    box-shadow: 0 24px 48px -34px rgba(15, 23, 42, .45);
+  }
+
+  .hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image:
+      linear-gradient(rgba(15, 23, 42, .045) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(15, 23, 42, .045) 1px, transparent 1px);
+    background-size: 28px 28px;
+    -webkit-mask-image: radial-gradient(circle at 22% 0%, #000 0%, transparent 68%);
+    mask-image: radial-gradient(circle at 22% 0%, #000 0%, transparent 68%);
+  }
+
+  .hero-eyebrow {
+    position: relative;
+    z-index: 1;
+    margin: 0;
+    font-size: .72rem;
+    font-weight: 700;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    color: #0f766e;
+  }
+
+  .hero-title {
+    position: relative;
+    z-index: 1;
+    margin: .4rem 0 .35rem;
+    font-size: 2.5rem;
+    line-height: 1.08;
+    letter-spacing: -.025em;
+    color: #0b1220;
+  }
+
+  .hero-cn {
+    margin-left: .7rem;
+    font-size: 1.05rem;
+    font-weight: 500;
+    letter-spacing: .08em;
+    color: #64748b;
+    vertical-align: .18em;
+  }
+
+  .hero-sub {
+    position: relative;
+    z-index: 1;
+    margin: 0 0 1.35rem;
+    font-size: 1rem;
+    color: #475569;
+  }
+
+  .hero-stats {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-wrap: wrap;
+    gap: .6rem;
+  }
+
+  .stat {
+    flex: 1 1 118px;
+    padding: .7rem .95rem;
+    border: 1px solid rgba(226, 232, 240, .95);
+    border-radius: 13px;
+    background: rgba(255, 255, 255, .78);
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px);
+    text-decoration: none;
+    transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+
+    b {
+      display: block;
+      font-size: 1.5rem;
+      line-height: 1.15;
+      letter-spacing: -.02em;
+      color: #0b1220;
+      font-variant-numeric: tabular-nums;
+    }
+
+    span {
+      display: block;
+      margin-top: .12rem;
+      font-size: .7rem;
+      font-weight: 600;
+      letter-spacing: .11em;
+      text-transform: uppercase;
+      color: #64748b;
+    }
+
+    &:hover {
+      transform: translateY(-2px);
+      border-color: #b8e3dc;
+      box-shadow: 0 16px 28px -22px rgba(13, 148, 136, .85);
+    }
+  }
+
+  .hero-links {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-wrap: wrap;
+    gap: .45rem;
+    margin-top: 1.15rem;
+  }
+
+  .chip {
+    padding: .32rem .82rem;
+    border: 1px solid #dde5ee;
+    border-radius: 999px;
+    background: #fff;
+    font-size: .8rem;
+    color: #0f172a;
+    text-decoration: none;
+    transition: border-color .16s ease, color .16s ease, background .16s ease;
+
+    &:hover,
+    &:focus {
+      border-color: #0f766e;
+      background: #f0fdfa;
+      color: #0f766e;
+      text-decoration: none;
+    }
+  }
+
+  .hero-meta {
+    position: relative;
+    z-index: 1;
+    margin: .85rem 0 0;
+    font-size: .72rem;
+    letter-spacing: .02em;
+    color: #94a3b8;
+  }
+
+  /* Section headings ------------------------------------------------------ */
+  > h1 {
+    position: relative;
+    margin: 2.6rem 0 1.1rem;
+    padding-bottom: .55rem;
+    border-bottom: 1px solid #e8eef5;
+    font-size: 1.32rem;
+    letter-spacing: -.01em;
+    color: #0b1220;
+
+    &::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -1px;
+      width: 68px;
+      height: 3px;
+      border-radius: 3px;
+      background: linear-gradient(90deg, #38bdf8, #0f766e);
+    }
+  }
+
+  /* News timeline --------------------------------------------------------- */
+  [id="news"] + ul {
+    position: relative;
+    margin: .5rem 0 1.4rem;
+    padding-left: 0;
+    list-style: none;
+
+    > li {
+      position: relative;
+      margin-left: .5rem;
+      padding: .3rem 0 .8rem 1.35rem;
+      border-left: 2px solid #e8eef5;
+      line-height: 1.62;
+
+      &::before {
+        content: "";
+        position: absolute;
+        left: -5.5px;
+        top: .78rem;
+        width: 9px;
+        height: 9px;
+        border-radius: 50%;
+        background: #0f766e;
+        box-shadow: 0 0 0 3px #e6f7f4;
+      }
+
+      &:last-child {
+        border-left-color: transparent;
+        padding-bottom: .1rem;
+      }
+
+      em {
+        font-style: normal;
+        font-weight: 700;
+        font-size: .86em;
+        letter-spacing: .02em;
+        color: #0f766e;
+        margin-right: .3rem;
+      }
+    }
+  }
+
+  /* Education timeline ---------------------------------------------------- */
+  [id="education-and-employment-history"] + ul > li {
+    padding: .35rem 0;
+    border-bottom: 1px dashed #e8eef5;
+
+    &:last-child {
+      border-bottom: 0;
+    }
+
+    em {
+      font-style: normal;
+      font-weight: 700;
+      color: #0f766e;
+    }
+  }
+
+  /* Reveal ---------------------------------------------------------------- */
+  .reveal {
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity .5s ease, transform .5s ease;
+  }
+
+  .reveal.revealed,
+  .revealed {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media screen and (max-width: 640px) {
+  .home {
+    .hero {
+      padding: 1.6rem 1.2rem 1.4rem;
+      border-radius: 14px;
+    }
+
+    .hero-title {
+      font-size: 1.9rem;
+    }
+
+    .hero-cn {
+      display: block;
+      margin: .2rem 0 0;
+      font-size: .95rem;
+      vertical-align: baseline;
+    }
+
+    .stat {
+      flex: 1 1 44%;
+    }
+  }
+}
+
+@media print {
+  .home .hero {
+    box-shadow: none;
+  }
+}

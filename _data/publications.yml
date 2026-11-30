@@ -14,7 +14,7 @@
 
 - year: 2027
   title: "CC-OCR v2: Fine-Grained Attribution of LMM Failures in Real-World Visual Document Understanding"
-  authors: "Chunyi Peng, Zhipeng Xu, Yuqi Xiong, Zulong Chen, Junhao Ji, Qing Liu, <b>Zhenghao Liu</b>, Zubao Qin, Bing Zhao, Jianqiang Wan, Jun Tang, Zhibo Yang, Shuai Bai, Dayiheng Liu, Maosong Sun"
+  authors: "Chunyi Peng, Zhipeng Xu, Yuqi Xiong, Zulong Chen, Junhao Ji, Qing Liu, <b>Zhenghao Liu</b>#, Zubao Qin, Bing Zhao, Jianqiang Wan, Jun Tang, Zhibo Yang, Shuai Bai, Dayiheng Liu, Maosong Sun"
   venue: "KDD 2027 (Datasets & Benchmarks Track)"
   cites: 0
   links:

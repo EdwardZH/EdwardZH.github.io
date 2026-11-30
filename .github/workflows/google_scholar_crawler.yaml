@@ -1,29 +1,61 @@
-name: Get Citation Data
+name: Refresh Google Scholar metrics
 
-on: 
- page_build: 
- schedule:
-  - cron:  '0 8 * * *'
+on:
+  schedule:
+    # 每天 03:00 UTC，北京时间 11:00
+    - cron: '0 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scholar-metrics
+  cancel-in-progress: true
 
 jobs:
-  build:
+  refresh:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v2
-    - name: Install Reqs
-      run: |
-        sudo apt-get install python3-setuptools
-    - name: Run
-      run: |
-        cd ./google_scholar_crawler
-        pip3 install -r requirements.txt
-        python3 main.py
-        cd ./results
-        git init
-        git config --local user.name "${GITHUB_ACTOR}"
-        export remote_repo="https://${GITHUB_ACTOR}:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git"
-        git add *.json
-        git commit -m "Updated Citation Data"
-        git push "${remote_repo}" HEAD:google-scholar-stats --force
-      env: 
-        GOOGLE_SCHOLAR_ID: ${{ secrets.GOOGLE_SCHOLAR_ID }}
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch metrics
+        env:
+          GOOGLE_SCHOLAR_ID: ${{ secrets.GOOGLE_SCHOLAR_ID || '4vrZRk0AAAAJ' }}
+          WRITE_SITE_DATA: '1'
+        run: python3 google_scholar_crawler/main.py
+
+      - name: Commit refreshed numbers to main
+        run: |
+          if git diff --quiet -- _data/scholar.yml; then
+            echo "Metrics unchanged, nothing to commit."
+            exit 0
+          fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add _data/scholar.yml
+          git commit -m "Refresh Google Scholar metrics"
+          git push origin HEAD:main
+
+      - name: Publish stats branch
+        run: |
+          if [ ! -f google_scholar_crawler/results/gs_data.json ]; then
+            echo "No fresh data this run, keeping the previous numbers."
+            exit 0
+          fi
+          stash=$(mktemp -d)
+          cp google_scholar_crawler/results/*.json "$stash"/
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan scholar-stats
+          git rm -rf . > /dev/null
+          cp "$stash"/*.json .
+          git add ./*.json
+          git commit -m "Updated Citation Data"
+          git push --force origin HEAD:google-scholar-stats

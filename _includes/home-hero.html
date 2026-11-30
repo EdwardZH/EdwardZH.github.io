@@ -1,0 +1,35 @@
+{% assign s = site.data.scholar %}
+<section class="hero">
+  <p class="hero-eyebrow">Associate Professor · Northeastern University</p>
+  <h1 class="hero-title">Zhenghao Liu<span class="hero-cn">刘正皓</span></h1>
+  <p class="hero-sub">Natural Language Processing · Information Retrieval · Retrieval-Augmented Generation</p>
+
+  <div class="hero-stats">
+    <a class="stat" href="https://scholar.google.com/citations?user=4vrZRk0AAAAJ" target="_blank" rel="noopener">
+      <b data-gs="citedby">{{ s.citations }}</b>
+      <span>Citations</span>
+    </a>
+    <a class="stat" href="https://scholar.google.com/citations?user=4vrZRk0AAAAJ" target="_blank" rel="noopener">
+      <b data-gs="hindex">{{ s.hindex }}</b>
+      <span>h-index</span>
+    </a>
+    <a class="stat" href="https://scholar.google.com/citations?user=4vrZRk0AAAAJ" target="_blank" rel="noopener">
+      <b data-gs="i10index">{{ s.i10index }}</b>
+      <span>i10-index</span>
+    </a>
+    <a class="stat" href="{{ '/publications/' | relative_url }}">
+      <b>90+</b>
+      <span>Papers</span>
+    </a>
+  </div>
+
+  <div class="hero-links">
+    <a class="chip" href="https://scholar.google.com/citations?user=4vrZRk0AAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+    <a class="chip" href="mailto:liuzhenghao@neu.edu.cn">Email</a>
+    <a class="chip" href="https://dblp.org/pid/243/2880-1.html" target="_blank" rel="noopener">DBLP</a>
+    <a class="chip" href="https://orcid.org/0000-0003-0083-3224" target="_blank" rel="noopener">ORCID</a>
+    <a class="chip" href="https://neuir.github.io" target="_blank" rel="noopener">Lab</a>
+  </div>
+
+  <p class="hero-meta">Google Scholar metrics refreshed <span data-gs="updated" data-date="{{ s.updated }}">{{ s.updated }}</span></p>
+</section>
