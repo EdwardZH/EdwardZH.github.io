@@ -40,7 +40,7 @@ I work with Ge Yu (<a href="https://scholar.google.com/citations?user=HClMOmUAAA
 
 {% include publications.html selected=true %}
 
-<strong>→ <a href="/publications/">Full publication list (2017–2026)</a></strong>
+<strong>→ <a href="/publications/">Full publication list (2017–2027)</a></strong>
 
 # 💬 Invited Talks
 - *2026.11*, "Trustworthy Reasoning of Large Language Models for the Legal Domain". The 14th China National Conference on Social Media Processing (SMP 2026), Legal Intelligence Forum, Beijing [<A href="https://mp.weixin.qq.com/s/XRB9QL5L-90XNoCzhxnhDg" target="_blank">link</A>].

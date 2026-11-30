@@ -1,6 +1,28 @@
 # 论文数据源：修改此文件即可更新首页"精选论文"和 /publications/ 完整列表
 # 字段：year / authors / title / venue / cites（Google Scholar 引用数）/ links(name,url) / selected（是否在首页展示）
 
+- year: 2027
+  title: "HiEviDR-Bench: A Benchmark for Hierarchical Evidence Aggregation in Deep Research"
+  authors: "Yubo Sun, Chunyi Peng, Yukun Yan, <b>Zhenghao Liu</b>, Sen Mei, Bangrui Xu, Xuanhe Zhou, Chi Chen, Maosong Sun"
+  venue: "KDD 2027 (Datasets & Benchmarks Track)"
+  cites: 0
+  links:
+    - name: "pdf"
+      url: "https://arxiv.org/abs/2607.25151"
+    - name: "codes"
+      url: "https://github.com/AI9Stars/HiEviDR-Bench"
+
+- year: 2027
+  title: "CC-OCR v2: Fine-Grained Attribution of LMM Failures in Real-World Visual Document Understanding"
+  authors: "Chunyi Peng, Zhipeng Xu, Yuqi Xiong, Zulong Chen, Junhao Ji, Qing Liu, <b>Zhenghao Liu</b>, Zubao Qin, Bing Zhao, Jianqiang Wan, Jun Tang, Zhibo Yang, Shuai Bai, Dayiheng Liu, Maosong Sun"
+  venue: "KDD 2027 (Datasets & Benchmarks Track)"
+  cites: 0
+  links:
+    - name: "pdf"
+      url: "https://arxiv.org/abs/2605.03903"
+    - name: "codes"
+      url: "https://github.com/Eioss/CC-OCR-V2"
+
 - year: 2026
   title: "Knowledge intensive agents"
   authors: "<b>Zhenghao Liu</b>, Pengcheng Huang, Zhipeng Xu, Xinze Li, Shuliang Liu, Chunyi Peng, Haidong Xin, Yukun Yan#, Shuo Wang, Xu Han, Zhiyuan Liu#, Maosong Sun, Yu Gu, Ge Yu"
