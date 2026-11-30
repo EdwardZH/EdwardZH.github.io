@@ -36,9 +36,9 @@ I work with Ge Yu (<a href="https://scholar.google.com/citations?user=HClMOmUAAA
 
 # 📝 Selected Publications
 
-<em>*</em> indicates equal contribution. <em>#</em> indicates corresponding author.
+<em>*</em> indicates equal contribution. <em>#</em> indicates corresponding author. Ranked by citation count (Google Scholar, Nov 2026).
 
-{% include publications.html selected=true %}
+{% include publications.html selected=true by_cites=true %}
 
 <strong>→ <a href="/publications/">Full publication list (2017–2026)</a></strong>
 

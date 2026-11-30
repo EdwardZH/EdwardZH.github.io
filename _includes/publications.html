@@ -2,13 +2,27 @@
   论文列表渲染器，数据来自 _data/publications.yml
   用法：
     {% include publications.html %}                  完整列表，按年份倒序
-    {% include publications.html selected=true %}    仅显示 selected: true 的论文
     {% include publications.html nav=true %}         顶部年份跳转 + 底部返回链接
+    {% include publications.html selected=true by_cites=true %}  精选论文，按引用数倒序（首页用）
 {%- endcomment -%}
 
 {%- assign pubs = site.data.publications -%}
-{%- assign years = pubs | map: "year" | uniq | sort | reverse -%}
 
+{%- if include.by_cites -%}
+
+{%- assign sel = pubs | where: "selected", true | sort: "cites" | reverse -%}
+<ul class="pub-list pub-list-flat">
+  {%- for p in sel %}
+  <li>
+    <span class="pub-line"><span class="pub-title">{{ p.title }}</span>{% for l in p.links %}<a class="pub-link" href="{{ l.url }}" target="_blank">{{ l.name }}</a>{% endfor %}</span>
+    <span class="pub-meta"><span class="pub-authors">{{ p.authors }}</span><span class="pub-venue">{{ p.venue }}</span>{% if p.cites > 0 %}<span class="pub-cites">{{ p.cites }} citations</span>{% endif %}</span>
+  </li>
+  {%- endfor %}
+</ul>
+
+{%- else -%}
+
+{%- assign years = pubs | map: "year" | uniq | sort | reverse -%}
 {%- if include.nav -%}
 <nav class="pub-yearnav">
   {%- for y in years %}{% assign c = pubs | where: "year", y %}<a href="#pub-{{ y }}">{{ y }}<span>{{ c.size }}</span></a>{% endfor -%}
@@ -34,6 +48,8 @@
   {%- endif -%}
 {%- endfor -%}
 
+{%- endif -%}
+
 {%- if include.nav %}
-<p class="pub-back"><a href="/">← Back to homepage</a><span class="pub-dot">·</span><a href="#main">↑ Back to top</a></p>
+<p class="pub-back"><a href="{{ '/' | relative_url }}">← Back to homepage</a><span class="pub-dot">·</span><a href="#main">↑ Back to top</a></p>
 {%- endif -%}

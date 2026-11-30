@@ -1,19 +1,21 @@
 # 论文数据源：修改此文件即可更新首页"精选论文"和 /publications/ 完整列表
-# 字段：year / authors / title / venue / links(name,url) / selected（是否在首页展示）
+# 字段：year / authors / title / venue / cites（Google Scholar 引用数）/ links(name,url) / selected（是否在首页展示）
+
 
 - year: 2026
   title: "Knowledge intensive agents"
   authors: "<b>Zhenghao Liu</b>, Pengcheng Huang, Zhipeng Xu, Xinze Li, Shuliang Liu, Chunyi Peng, Haidong Xin, Yukun Yan#, Shuo Wang, Xu Han, Zhiyuan Liu#, Maosong Sun, Yu Gu, Ge Yu"
   venue: "AI Open"
+  cites: 10
   links:
     - name: "pdf"
       url: "https://www.sciencedirect.com/science/article/pii/S2666651026000033"
-  selected: true
 
 - year: 2026
   title: "LISRec: Modeling User Preferences with Learned Item Shortcuts for Sequential Recommendation"
   authors: "Haidong Xin, <b>Zhenghao Liu</b>#, Sen Mei, Yukun Yan, Shi Yu, Shuo Wang, Yu Chen, Zulong Gu, Ge Yu, Chenyan Xiong"
   venue: "KDD 2026"
+  cites: 4
   links:
     - name: "pdf"
       url: "https://dl.acm.org/doi/abs/10.1145/3770854.3780337"
@@ -24,6 +26,7 @@
   title: "Mixture-of-Retrieval Experts for Reasoning-Guided Multimodal Knowledge Exploitation"
   authors: "Chunyi Peng*, Zhipeng Xu*, <b>Zhenghao Liu</b>#, Yishan Li, Yukun Yan, Shuo Wang, Yu Gu, Minghe Yu, Ge Yu, Maosong Sun"
   venue: "SIGIR 2026"
+  cites: 23
   links:
     - name: "pdf"
       url: "https://dl.acm.org/doi/abs/10.1145/3805712.3809588"
@@ -34,6 +37,7 @@
   title: "ReAlign: Optimizing the Visual Document Retriever with Reasoning-Guided Fine-Grained Alignment"
   authors: "Hao Yang*, Yifan Ji*, Zhipeng Xu*, <b>Zhenghao Liu</b>#, Yukun Yan, Zulong Chen, Shuo Wang, Yu Gu, Ge Yu"
   venue: "SIGIR 2026"
+  cites: 7
   links:
     - name: "pdf"
       url: "https://dl.acm.org/doi/abs/10.1145/3805712.3809602"
@@ -44,6 +48,7 @@
   title: "Mitigating Visual Hallucinations via Evidence-Guided Multi-Image Reasoning in Visual Retrieval-Augmented Generation"
   authors: "Yubo Sun, Chunyi Peng, Yukun Yan, Shi Yu, <b>Zhenghao Liu</b>, Sen Mei, Chi Chen, Maosong Sun"
   venue: "MM 2026"
+  cites: 20
   links:
     - name: "pdf"
       url: "https://dl.acm.org/doi/10.1145/3767308.3835581"
@@ -54,6 +59,7 @@
   title: "Attention Switch is All You Need: Collaborative Token and KV Compression for Long Video Inference in Hybrid MLLMs"
   authors: "Fan Li, Yu Gu, Zhigang Wang, <b>Zhenghao Liu</b>, Fangling Leng, Xiaohua Li, Fangfang Li, Ge Yu, Yangzhao Xiang"
   venue: "MM 2026"
+  cites: 0
   links:
     - name: "pdf"
       url: "https://dl.acm.org/doi/10.1145/3767308.3836530"
@@ -62,28 +68,29 @@
   title: "Long-Chain Reasoning Distillation via Adaptive Prefix Alignment"
   authors: "<b>Zhenghao Liu</b>#*, Zhuoyang Wu*, Xinze Li, Yukun Yan, Shuo Wang, Zulong Chen, Yu Gu, Ge Yu, Maosong Sun"
   venue: "ACL 2026"
+  cites: 7
   links:
     - name: "pdf"
       url: "https://aclanthology.org/2026.acl-long.822/"
     - name: "codes"
       url: "https://github.com/NEUIR/P-ALIGN"
-  selected: true
 
 - year: 2026
   title: "LexRel: Benchmarking Legal Relation Extraction for Chinese Civil Cases"
   authors: "Yida Cai, Ranjuexiao Hu, Huiyuan Xie#, Chenyang Li, Yun Liu, Yuxiao Ye, <b>Zhenghao Liu</b>, Weixing Shen, Zhiyuan Liu#"
   venue: "ACL 2026"
+  cites: 3
   links:
     - name: "pdf"
       url: "https://aclanthology.org/2026.acl-long.980/"
     - name: "codes"
       url: "https://github.com/thunlp/LexRel"
-  selected: true
 
 - year: 2026
   title: "Empirical Analysis of Decoding Biases in Masked Diffusion Models"
   authors: "Pengcheng Huang, Tianming Liu, <b>Zhenghao Liu</b>#, Yukun Yan, Shuo Wang, Tong Xiao, Zulong Chen, Maosong Sun"
   venue: "ACL 2026"
+  cites: 48
   links:
     - name: "pdf"
       url: "https://aclanthology.org/2026.acl-long.311/"
@@ -94,6 +101,7 @@
   title: "UNIKIE-BENCH: Benchmarking Large Multimodal Models for Key Information Extraction in Visual Documents"
   authors: "Yifan Ji*, Zhipeng Xu*, <b>Zhenghao Liu</b>#, Zulong Chen, Qian Zhang, Zhibo Yang, Junyang Lin, Yu Gu, Ge Yu, Maosong Sun"
   venue: "ACL 2026"
+  cites: 12
   links:
     - name: "pdf"
       url: "https://aclanthology.org/2026.acl-long.287/"
@@ -104,17 +112,18 @@
   title: "Chunks as Arms: Multi-Armed Bandit-Guided Sampling for Long-Context LLM Preference Optimization"
   authors: "Shaohua Duan*, Pengcheng Huang*, Xinze Li, <b>Zhenghao Liu</b>#, Xiaoyuan Yi, Yukun Yan, Shuo Wang, Yu Gu, Ge Yu, Maosong Sun"
   venue: "ACL 2026"
+  cites: 6
   links:
     - name: "pdf"
       url: "https://aclanthology.org/2026.acl-long.161/"
     - name: "codes"
       url: "https://github.com/NEUIR/LongMab-PO"
-  selected: true
 
 - year: 2026
   title: "CheckRLM: Effective Knowledge–Thought Coherence Checking in Retrieval-Augmented Reasoning"
   authors: "Dingling Xu*, Ruobing Wang*, Qingfei Zhao, Yukun Yan#, Zhichun Wang#, Daren Zha, Shi Yu, <b>Zhenghao Liu</b>, Shuo Wang, Xu Han, Maosong Sun"
   venue: "ACL 2026"
+  cites: 0
   links:
     - name: "pdf"
       url: "https://aclanthology.org/2026.acl-long.1780/"
@@ -125,6 +134,7 @@
   title: "Towards Efficient and Effective Diffusion Language Model Inference via Semantic-Aware Adaptive Denoising"
   authors: "Fan Li, Yu Gu#, Zhigang Wang, Fangling Leng, <b>Zhenghao Liu</b>, Ge Yu"
   venue: "ACL 2026"
+  cites: 0
   links:
     - name: "pdf"
       url: "https://aclanthology.org/2026.acl-long.819/"
@@ -133,6 +143,7 @@
   title: "MetaMem: Evolving Meta-Memory for Knowledge Utilization through Self-Reflective Symbolic Optimization"
   authors: "Haidong Xin, Xinze Li, <b>Zhenghao Liu</b>#, Yukun Yan#, Shuo Wang, Cheng Yang, Yu Gu, Ge Yu, Maosong Sun"
   venue: "ACL 2026: Findings"
+  cites: 13
   links:
     - name: "pdf"
       url: "https://aclanthology.org/2026.findings-acl.270/"
@@ -143,6 +154,7 @@
   title: "Revealing the Attention Floating Mechanism in Masked Diffusion Models"
   authors: "Xin Dai, Pengcheng Huang, <b>Zhenghao Liu</b>#, Shuo Wang#, Yukun Yan, Chaojun Xiao, Yu Gu, Ge Yu, Maosong Sun"
   venue: "ACL 2026: Findings"
+  cites: 5
   links:
     - name: "pdf"
       url: "https://aclanthology.org/2026.findings-acl.404/"
@@ -153,6 +165,7 @@
   title: "Lang2Act: Fine-Grained Visual Reasoning through Self-Emergent Linguistic Toolchains"
   authors: "Yuqi Xiong, Chunyi Peng, Zhipeng Xu, <b>Zhenghao Liu</b>#, Zulong Chen, Yukun Yan, Shuo Wang, Yu Gu, Ge Yu"
   venue: "ACL 2026: Findings"
+  cites: 8
   links:
     - name: "pdf"
       url: "https://aclanthology.org/2026.findings-acl.409/"
@@ -163,6 +176,7 @@
   title: "Mitigating Judgment Preference Bias in Large Language Models through Group-Based Polling"
   authors: "Shuliang Liu, Zhipeng Xu, <b>Zhenghao Liu</b>#, Yukun Yan, Minghe Yu, Yu Gu, Chong Chen, Huiyuan Xie, Ge Yu"
   venue: "ACL 2026: Findings"
+  cites: 2
   links:
     - name: "pdf"
       url: "https://aclanthology.org/2026.findings-acl.71/"
@@ -173,6 +187,7 @@
   title: "Enhancing Long-Chain Reasoning Distillation through Error-Aware Self-Reflection"
   authors: "Zhuoyang Wu, Xinze Li, <b>Zhenghao Liu</b>#, Yukun Yan, Zhiyuan Liu, Minghe Yu, Cheng Yang, Yu Gu, Ge Yu, Maosong Sun"
   venue: "ACL 2026: Findings"
+  cites: 5
   links:
     - name: "pdf"
       url: "https://aclanthology.org/2026.findings-acl.72/"
@@ -183,6 +198,7 @@
   title: "HqeKV: Towards Hybrid Quantization and Eviction for KV Cache in Long-Context LLM Inference"
   authors: "He Wang, Yu Gu, Fangfang Li#, Zhigang Wang, <b>Zhenghao Liu</b>, Ning Wang, Xiaohua Li, Ge Yu"
   venue: "ACL 2026: Findings"
+  cites: 0
   links:
     - name: "pdf"
       url: "https://aclanthology.org/2026.findings-acl.201/"
@@ -193,6 +209,7 @@
   title: "Finding What Matters: Anchoring Context Knowledge with Evolving Indices for Iterative Retrieval"
   authors: "Mingyan Wu*, <b>Zhenghao Liu</b>#*, Xinze Li, Yuqing Lan, Yukun Yan, Shuo Wang, Cheng Yang, Minghe Yu, Zheni Zeng, Maosong Sun"
   venue: "EMNLP 2026"
+  cites: 6
   links:
     - name: "pdf"
       url: "https://aclanthology.org/2026.emnlp-main.558/"
@@ -203,6 +220,7 @@
   title: "MemoryCard: Topic-Aware Multi-Modal Clue Compression for Long-Video Question Answering"
   authors: "Qing Yang, Pengcheng Huang, Xinze Li, <b>Zhenghao Liu</b>#, Yukun Yan, Yu Gu, Ge Yu, Gang Li, Maosong Sun"
   venue: "EMNLP 2026"
+  cites: 4
   links:
     - name: "pdf"
       url: "https://aclanthology.org/2026.emnlp-main.553/"
@@ -213,6 +231,7 @@
   title: "PVFH-Bench: Benchmarking Premise-Induced Visual Fixation Hallucinations in Vision-Language Models"
   authors: "Xinhao Wang, Junbo Cui, <b>Zhenghao Liu</b>#, Yuan Yao, Xiaohua Li, Yu Gu, Ge Yu"
   venue: "EMNLP 2026"
+  cites: 1
   links:
     - name: "pdf"
       url: "https://aclanthology.org/2026.emnlp-main.251/"
@@ -221,6 +240,7 @@
   title: "KARE-RAG: Knowledge-Aware Refinement and Enhancement for RAG"
   authors: "Yongjian Li*, HaoCheng Chu*, Yukun Yan#, <b>Zhenghao Liu</b>, Shi Yu, Zheni Zeng, Ruobing Wang, Sen Song#, Zhiyuan Liu, Maosong Sun"
   venue: "EMNLP 2026: Findings"
+  cites: 3
   links:
     - name: "pdf"
       url: "https://aclanthology.org/2026.findings-emnlp.2311/"
@@ -229,6 +249,7 @@
   title: "Scientific Knowledge-driven Decoding Constraints Improving the Reliability of LLMs"
   authors: "Maotian Ma*, Zheni Zeng*#, <b>Zhenghao Liu</b>, Yukun Yan#"
   venue: "EMNLP 2026: Findings"
+  cites: 0
   links:
     - name: "pdf"
       url: "https://aclanthology.org/2026.findings-emnlp.1098/"
@@ -237,6 +258,7 @@
   title: "Writing As Reasoning: Interleaving Drafting and Deepening for Open-Ended Deep Research"
   authors: "Yishan Li*, Wentong Chen*, Yukun Yan#, Mingwei Li, Kunpeng Liu, Xin Cong, Shuo Wang, Zhong Zhang, Yaxi Lu, <b>Zhenghao Liu</b>, Yankai Lin#, Zhiyuan Liu#, Maosong Sun"
   venue: "EMNLP 2026: Findings"
+  cites: 0
   links:
     - name: "pdf"
       url: "https://aclanthology.org/2026.findings-emnlp.2336/"
@@ -245,6 +267,7 @@
   title: "Know More, Know Clearer: A Meta-Cognitive Framework for Knowledge Augmentation in Large Language Models"
   authors: "Hao Chen, Ye He, Yuchun Fan, Yukun Yan#, <b>Zhenghao Liu</b>, Qingfu Zhu, Maosong Sun, Wanxiang Che#"
   venue: "ICML 2026"
+  cites: 5
   links:
     - name: "pdf"
       url: "https://openreview.net/pdf?id=ENuMNYCiV6"
@@ -255,6 +278,7 @@
   title: "A Regime-Aware Trajectory Prediction Framework for 1000+ Systems Biology Models"
   authors: "Heng Rao, Jason Zipeng Zhang, Yu Gu#, <b>Zhenghao Liu</b>, Ge Yu, Jeffrey Su, Yang Cao, Fan Yang, Minghan Chen#"
   venue: "ICML 2026"
+  cites: 0
   links:
     - name: "pdf"
       url: "https://openreview.net/pdf?id=sI3UUkXJxs"
@@ -265,6 +289,7 @@
   title: "LexChain: Modeling Legal Reasoning Chains for Chinese Tort Case Analysis"
   authors: "Huiyuan Xie*, Chenyang Li*, Huining Zhu, Chubin Zhang, Yuxiao Ye#, <b>Zhenghao Liu</b>, Zhiyuan Liu#"
   venue: "AAAI 2026"
+  cites: 5
   links:
     - name: "pdf"
       url: "https://ojs.aaai.org/index.php/AAAI/article/view/40906"
@@ -275,16 +300,19 @@
   title: "PathRAG: Pruning Graph-based Retrieval Augmented Generation with Relational Paths"
   authors: "Boyu Chen, Zirui Guo, Zidan Yang, Yuluo Chen, Junze Chen, <b>Zhenghao Liu</b>, Chuan Shi, Cheng Yang#"
   venue: "AAAI 2026"
+  cites: 159
   links:
     - name: "pdf"
       url: "https://arxiv.org/pdf/2502.14902"
     - name: "codes"
       url: "https://github.com/BUPT-GAMMA/PathRAG"
+  selected: true
 
 - year: 2026
   title: "HIPPO: Enhancing the Table Understanding Capability of Large Language Models through Hybrid-Modal Preference Optimization"
   authors: "Haolan Wang, <b>Zhenghao Liu</b>, Xinze Li, Xiaocui Yang, Yu Gu, Yukun Yan, Qi Shi, Fangfang Li#, Chong Chen, Ge Yu"
   venue: "DASFAA 2026"
+  cites: 11
   links:
     - name: "pdf"
       url: "https://link.springer.com/chapter/10.1007/978-981-92-0372-7_13"
@@ -295,6 +323,7 @@
   title: "Legal∆: Enhancing Legal Reasoning in LLMS via Reinforcement Learning with Chain-Of-Thought Guided Information Gain"
   authors: "Xin Dai*, Buqiang Xu*, <b>Zhenghao Liu</b>#, Yukun Yan, Huiyuan Xie, Xiaoyuan Yi"
   venue: "ICASSP 2026"
+  cites: 17
   links:
     - name: "pdf"
       url: "https://ieeexplore.ieee.org/document/11464256"
@@ -305,6 +334,7 @@
   title: "EDITMEM: Enhancing Multi-Hop Fact Verification Via Editable Memory"
   authors: "Yuqing Lan, <b>Zhenghao Liu</b>#, Yu Gu#, Ge Yu"
   venue: "ICASSP 2026"
+  cites: 0
   links:
     - name: "pdf"
       url: "https://ieeexplore.ieee.org/abstract/document/11463827"
@@ -315,6 +345,7 @@
   title: "RLAIF-SPA: Optimizing LLM-based Emotional Speech Synthesis via RLAIF"
   authors: "Qing Yang, <b>Zhenghao Liu</b>#, Junxin Wang, Yangfan Du, Pengcheng Huang, Tong Xiao#"
   venue: "IJCNN 2026"
+  cites: 4
   links:
     - name: "pdf"
       url: "https://arxiv.org/pdf/2510.14628v1"
@@ -325,6 +356,7 @@
   title: "ThinkNote: Enhancing Knowledge Integration and Utilization of Large Language Models via Constructivist Cognition Modeling"
   authors: "Zhipeng Xu, <b>Zhenghao Liu</b>#, Yukun Yan, Shuo Wang, Shi Yu, Zheni Zeng, Chaojun Xiao, Zhiyuan Liu, Ge Yu, Chenyan Xiong"
   venue: "EACL 2026: Findings"
+  cites: 51
   links:
     - name: "pdf"
       url: "https://aclanthology.org/2026.findings-eacl.12/"
@@ -335,17 +367,18 @@
   title: "RankCoT: Refining Knowledge for Retrieval-Augmented Generation through Ranking Chain-of-Thoughts"
   authors: "Mingyan Wu, <b>Zhenghao Liu</b>#, Yukun Yan#, Xinze Li, Shi Yu, Zheni Zeng, Yu Gu, Ge Yu"
   venue: "ACL 2025"
+  cites: 34
   links:
     - name: "pdf"
       url: "https://aclanthology.org/2025.acl-long.629.pdf"
     - name: "codes"
       url: "https://github.com/NEUIR/RankCoT"
-  selected: true
 
 - year: 2025
   title: "Judge as A Judge: Improving the Evaluation of Retrieval-Augmented Generation through the Judge-Consistency of Large Language Models"
   authors: "Shuliang Liu, Xinze Li, <b>Zhenghao Liu</b>#, Yukun Yan, Cheng Yang, Zheni Zeng, Zhiyuan Liu, Maosong Sun, Ge Yu"
   venue: "ACL 2025: Findings"
+  cites: 19
   links:
     - name: "pdf"
       url: "https://aclanthology.org/2025.findings-acl.301.pdf"
@@ -356,16 +389,19 @@
   title: "RAGEval: Scenario Specific RAG Evaluation Dataset Generation Framework"
   authors: "Kunlun Zhu, Yifan Luo, Dingling Xu, Yukun Yan, <b>Zhenghao Liu</b>, Shi Yu, Ruobing Wang, Shuo Wang, Yishan Li, Nan Zhang, Xu Han, Zhiyuan Liu, Maosong Sun"
   venue: "ACL 2025"
+  cites: 129
   links:
     - name: "pdf"
       url: "https://aclanthology.org/2025.acl-long.418.pdf"
     - name: "codes"
       url: "https://github.com/OpenBMB/RAGEval"
+  selected: true
 
 - year: 2025
   title: "Enhancing the Patent Matching Capability of Large Language Models via the Memory Graph"
   authors: "Qiushi Xiong, Zhipeng Xu, <b>Zhenghao Liu</b>#, Mengjia Wang, Zulong Chen, Yue Sun, Yu Gu, Xiaohua Li, Ge Yu"
   venue: "SIGIR 2025"
+  cites: 9
   links:
     - name: "pdf"
       url: "https://dl.acm.org/doi/10.1145/3726302.3729970"
@@ -376,17 +412,18 @@
   title: "ParamMute: Suppressing Knowledge-Critical FFNs for Faithful Retrieval-Augmented Generation"
   authors: "Pengcheng Huang, <b>Zhenghao Liu</b>#, Yukun Yan, Haiyan Zhao, Xiaoyuan Yi, Hao Chen, Zhiyuan Liu, Maosong Sun, Tong Xiao, Ge Yu, Chenyan Xiong"
   venue: "NeurIPS 2025"
+  cites: 27
   links:
     - name: "pdf"
       url: "https://openreview.net/forum?id=CyUq9D99vE"
     - name: "codes"
       url: "https://openreview.net/forum?id=CyUq9D99vE"
-  selected: true
 
 - year: 2025
   title: "A*-Thought: Efficient Reasoning via Bidirectional Compression for Low-Resource Settings"
   authors: "Xiaoang Xu, Shuo Wang, Xu Han, <b>Zhenghao Liu</b>, Huijia Wu, Peipei Li, Zhiyuan Liu, Maosong Sun, Zhaofeng He"
   venue: "NeurIPS 2025"
+  cites: 12
   links:
     - name: "pdf"
       url: "https://arxiv.org/abs/2505.24550"
@@ -397,17 +434,18 @@
   title: "RAG-DDR: Optimizing Retrieval-Augmented Generation Using Differentiable Data Rewards"
   authors: "Xinze Li*, Sen Mei*, <b>Zhenghao Liu</b>#, Yukun Yan#, Shuo Wang, Shi Yu, Zheni Zeng, Hao Chen, Ge Yu, Zhiyuan Liu, Maosong Sun, Chenyan Xiong"
   venue: "ICLR 2025"
+  cites: 55
   links:
     - name: "pdf"
       url: "https://arxiv.org/abs/2410.13509"
     - name: "codes"
       url: "https://github.com/OpenMatch/RAG-DDR"
-  selected: true
 
 - year: 2025
   title: "VisRAG: Vision-based Retrieval-augmented Generation on Multi-modality Documents"
   authors: "Shi Yu, Chaoyue Tang, Bokai Xu, Junbo Cui, Junhao Ran, Yukun Yan, <b>Zhenghao Liu</b>, Shuo Wang, Xu Han, Zhiyuan Liu, Maosong Sun"
   venue: "ICLR 2025"
+  cites: 450
   links:
     - name: "pdf"
       url: "https://arxiv.org/pdf/2410.10594"
@@ -419,16 +457,19 @@
   title: "Advancing llm reasoning generalists with preference trees"
   authors: "Lifan Yuan, Ganqu Cui, Hanbin Wang, Ning Ding, Xingyao Wang, Jia Deng, Boji Shan, Huimin Chen, Ruobing Xie, Yankai Lin, <b>Zhenghao Liu</b>, Bowen Zhou, Hao Peng, Zhiyuan Liu, Maosong Sun"
   venue: "ICLR 2025"
+  cites: 247
   links:
     - name: "pdf"
       url: "https://arxiv.org/pdf/2404.02078"
     - name: "codes"
       url: "https://github.com/OpenBMB/Eurus"
+  selected: true
 
 - year: 2025
   title: "Benchmarking Retrieval-Augmented Generation in Multi-Modal Contexts"
   authors: "<b>Zhenghao Liu</b>, Xingsheng Zhu, Tianshuo Zhou, Xinyi Zhang, Xiaoyuan Yi, Yukun Yan, Ge Yu, Maosong Sun"
   venue: "MM 2025"
+  cites: 21
   links:
     - name: "pdf"
       url: "https://dl.acm.org/doi/10.1145/3746027.3755625"
@@ -439,6 +480,7 @@
   title: "ExpandR: Teaching Dense Retrievers Beyond Queries with LLM Guidance"
   authors: "Sijia Yao*, Pengcheng Huang*,  <b>Zhenghao Liu</b>#, Yu Gu, Yukun Yan, Shi Yu, Ge Yu"
   venue: "EMNLP 2025"
+  cites: 25
   links:
     - name: "pdf"
       url: "https://aclanthology.org/2025.emnlp-main.963/"
@@ -449,6 +491,7 @@
   title: "ClueAnchor: Clue-Anchored Knowledge Reasoning Exploration and Optimization for Retrieval-Augmented Generation"
   authors: "Hao Chen*, Yukun Yan*, Sen Mei, Wanxiang Che#, <b>Zhenghao Liu</b>#, Qi Shi, Xinze Li, Yuchun Fan, Pengcheng Huang, Qiushi Xiong, Zhiyuan Liu, Maosong Sun"
   venue: "EMNLP 2025: Findings"
+  cites: 7
   links:
     - name: "pdf"
       url: "https://aclanthology.org/2025.findings-emnlp.1049/"
@@ -459,6 +502,7 @@
   title: "ReCUT: Balancing Reasoning Length and Accuracy in LLMs via Stepwise Trails and Preference Optimization"
   authors: "Zhensheng Jin*, Xinze Li*, Yifan Ji, Chunyi Peng, <b>Zhenghao Liu</b>#, Qi Shi, Yukun Yan, Shuo Wang, Furong Peng, Ge Yu"
   venue: "EMNLP 2025: Findings"
+  cites: 21
   links:
     - name: "pdf"
       url: "https://aclanthology.org/2025.findings-emnlp.770/"
@@ -469,6 +513,7 @@
   title: "PersLLM: A Personified Training Approach for Large Language Models"
   authors: "Zheni Zeng, Jiayi Chen, Huimin Chen, Yukun Yan, Yuxuan Chen, <b>Zhenghao Liu</b>, Zhiyuan Liu, Maosong Sun"
   venue: "EMNLP 2025: Findings"
+  cites: 15
   links:
     - name: "pdf"
       url: "https://aclanthology.org/2025.findings-emnlp.457/"
@@ -479,6 +524,7 @@
   title: "DeepNote: Note-Centric Deep Retrieval-Augmented Generation"
   authors: "Ruobing Wang, Qingfei Zhao, Yukun Yan, Daren Zha, Yuxuan Chen, Shi Yu, <b>Zhenghao Liu</b>, Yixuan Wang, Shuo Wang, Xu Han, Zhiyuan Liu, Maosong Sun"
   venue: "EMNLP 2025: Findings"
+  cites: 32
   links:
     - name: "pdf"
       url: "https://aclanthology.org/2025.findings-emnlp.1073/"
@@ -489,6 +535,7 @@
   title: "KBAlign: Efficient Self Adaptation on Specific Textual Knowledge Bases"
   authors: "Zheni Zeng*, Yuxuan Chen*, Shi Yu, Ruobing Wang, Yukun Yan, <b>Zhenghao Liu</b>, Shuo Wang, Xu Han, Zhiyuan Liu, Maosong Sun"
   venue: "EMNLP 2025: Findings"
+  cites: 6
   links:
     - name: "pdf"
       url: "https://aclanthology.org/2025.findings-emnlp.728/"
@@ -499,6 +546,7 @@
   title: "COAST: Enhancing the Code Debugging Ability of LLMs through Communicative Agent Based Data Synthesis"
   authors: "Weiqing Yang, Hanbin Wang, <b>Zhenghao Liu</b>#, Xinze Li, Yukun Yan, Shuo Wang, Yu Gu, Minghe Yu, Zhiyuan Liu, Ge Yu"
   venue: "NAACL 2025: Findings"
+  cites: 37
   links:
     - name: "pdf"
       url: "https://arxiv.org/abs/2408.05006"
@@ -509,6 +557,7 @@
   title: "Leveraging Student Profiles and the Mamba Framework to Enhance Knowledge Tracing"
   authors: "Mingxing Shao, Tiancheng Zhang, Minghe Yu, <b>Zhenghao Liu</b>, Yifang Yin, Hengyu Liu, Ge Yu"
   venue: "ECML-PKDD 2025"
+  cites: 2
   links:
     - name: "pdf"
       url: "https://link.springer.com/chapter/10.1007/978-3-032-06109-6_12"
@@ -519,6 +568,7 @@
   title: "Learning Refined Document Representations for Dense Retrieval via Deliberate Thinking"
   authors: "Yifan Ji*, Zhipeng Xu*, <b>Zhenghao Liu</b>#, Yukun Yan, Shi Yu, Yishan Li, Zhiyuan Liu, Yu Gu, Ge Yu, Maosong Sun"
   venue: "SIGIR-AP 2025"
+  cites: 17
   links:
     - name: "pdf"
       url: "https://arxiv.org/abs/2502.12974"
@@ -529,6 +579,7 @@
   title: "LegalDuet: Learning Fine-Grained Representations for Legal Judgment Prediction via a Dual-View Contrastive Learning"
   authors: "Buqiang Xu*, Xin Dai*, <b>Zhenghao Liu</b>#, Huiyuan Xie, Xiaoyuan Yi, Shuo Wang, Yukun Yan, Liner Yang, Yu Gu, Ge Yu"
   venue: "ADMA 2025"
+  cites: 9
   links:
     - name: "pdf"
       url: "https://link.springer.com/chapter/10.1007/978-981-95-3453-1_23"
@@ -539,6 +590,7 @@
   title: "BLCU-ICALL at BEA 2025 Shared Task: Multi-Strategy Evaluation of AI Tutors"
   authors: "Jiyuan An, Xiang Fu, Bo Liu, Xuquan Zong, Cunliang Kong, Shuliang Liu, Shuo Wang, <b>Zhenghao Liu</b>, Liner Yang, Hanghang Fan, Erhong Yang"
   venue: "BEA 2025"
+  cites: 1
   links:
     - name: "pdf"
       url: "https://aclanthology.org/2025.bea-1.84/"
@@ -547,6 +599,7 @@
   title: "Cleaner Pretraining Corpus Curation with Neural Web Scraping"
   authors: "Zhipeng Xu, <b>Zhenghao Liu</b>#, Yukun Yan, Zhiyuan Liu, Ge Yu, Chenyan Xiong"
   venue: "ACL 2024"
+  cites: 18
   links:
     - name: "pdf"
       url: "https://arxiv.org/abs/2402.14652"
@@ -557,6 +610,7 @@
   title: "MARVEL: Unlocking the Multi-Modal Capability of Dense Retrieval via Visual Module Plugin"
   authors: "Tianshuo Zhou, Sen Mei, Xinze Li, <b>Zhenghao Liu</b>#, Chenyan Xiong, Zhiyuan Liu, Yu Gu, Ge Yu"
   venue: "ACL 2024"
+  cites: 42
   links:
     - name: "pdf"
       url: "https://arxiv.org/abs/2310.14037"
@@ -567,16 +621,19 @@
   title: "INTERVENOR: Prompting the Coding Ability of Large Language Models with the Interactive Chain of Repair"
   authors: "Hanbin Wang, <b>Zhenghao Liu</b>#, Shuo Wang, Ganqu Cui, Ning Ding, Zhiyuan Liu, Ge Yu"
   venue: "ACL 2024: Findings"
+  cites: 73
   links:
     - name: "pdf"
       url: "https://arxiv.org/abs/2311.09868"
     - name: "codes"
       url: "https://github.com/NEUIR/INTERVENOR"
+  selected: true
 
 - year: 2024
   title: "UltraLink: An Open-Source Knowledge-Enhanced Multilingual Supervised Fine-tuning Dataset"
   authors: "Haoyu Wang, Shuo Wang, Yukun Yan, Xujia Wang, Zhiyu Yang, Yuzhuang Xu, <b>Zhenghao Liu</b>, Liner Yang, Ning Ding, Xu Han, Zhiyuan Liu, Maosong Sun"
   venue: "ACL 2024"
+  cites: 5
   links:
     - name: "pdf"
       url: "https://arxiv.org/abs/2402.04588"
@@ -587,16 +644,19 @@
   title: "MatPlotAgent: Method and Evaluation for LLM-Based Agentic Scientific Data Visualization"
   authors: "Zhiyu Yang, Zihan Zhou, Shuo Wang, Xin Cong, Xu Han, Yukun Yan, <b>Zhenghao Liu</b>, Zhixing Tan, Pengyuan Liu, Dong Yu, Zhiyuan Liu, Xiaodong Shi, Maosong Sun"
   venue: "ACL 2024: Findings"
+  cites: 185
   links:
     - name: "pdf"
       url: "https://arxiv.org/abs/2402.11453"
     - name: "codes"
       url: "https://github.com/thunlp/MatPlotAgent"
+  selected: true
 
 - year: 2024
   title: "Modeling User Viewing Flow Using Large Language Models for Article Recommendation"
   authors: "<b>Zhenghao Liu</b>, Zulong Chen*, Moufeng Zhang*, Shaoyang Duan, Hong Wen, Liangyue Li, Nan Li, Yu Gu, Ge Yu"
   venue: "WebConf 2024"
+  cites: 22
   links:
     - name: "pdf"
       url: "https://arxiv.org/abs/2311.07619"
@@ -605,6 +665,7 @@
   title: "Chameleon: Towards Update-Efficient Learned Indexing for Locally Skewed Data"
   authors: "Na Guo, Yaqi Wang, Wenli Sun, Yu Gu, Jianzhong Qi, <b>Zhenghao Liu</b>, Xiufeng Xia, Ge Yu"
   venue: "ICDE 2024"
+  cites: 13
   links:
     - name: "pdf"
       url: "https://ieeexplore.ieee.org/abstract/document/10597777/"
@@ -613,6 +674,7 @@
   title: "Enhancing Legal Case Retrieval via Scaling High-quality Synthetic Query-Candidate Pairs"
   authors: "Cheng Gao, Chaojun Xiao, <b>Zhenghao Liu</b>, Huimin Chen, Zhiyuan Liu, Maosong Sun"
   venue: "EMNLP 2024"
+  cites: 28
   links:
     - name: "pdf"
       url: "https://aclanthology.org/2024.emnlp-main.402.pdf"
@@ -623,6 +685,7 @@
   title: "Fusion-in-T5: Unifying Variant Signals for Simple and Effective Document Ranking with Attention Fusion"
   authors: "Shi Yu, Chenghao Fan, Chenyan Xiong, David Jin, Zhiyuan Liu, <b>Zhenghao Liu#</b>"
   venue: "COLING 2024"
+  cites: 7
   links:
     - name: "pdf"
       url: "https://arxiv.org/abs/2305.14685"
@@ -633,6 +696,7 @@
   title: "MCTS: A Multi-Reference Chinese Text Simplification Dataset"
   authors: "Ruining Chong, Luming Lu, Liner Yang, Jinran Nie, <b>Zhenghao Liu</b>, Shuo Wang, Shuhan Zhou, Yaoxin Li, Erhong Yang"
   venue: "COLING 2024"
+  cites: 9
   links:
     - name: "pdf"
       url: "https://arxiv.org/abs/2306.02796"
@@ -643,6 +707,7 @@
   title: "Toolink: Linking toolkit creation and using through chain-of-solving on open-source model"
   authors: "Cheng Qian, Chenyan Xiong, <b>Zhenghao Liu</b>, Zhiyuan Liu"
   venue: "NAACL 2024"
+  cites: 37
   links:
     - name: "pdf"
       url: "https://arxiv.org/abs/2310.05155"
@@ -653,6 +718,7 @@
   title: "Building A Coding Assistant via the Retrieval-Augmented Language Model"
   authors: "Xinze Li, Hanbin Wang, <b>Zhenghao Liu</b>#, Shi Yu, Shuo Wang, Yukun Yan, Yukai Fu, Yu Gu, Ge Yu"
   venue: "ACM Transactions on Information Systems (TOIS)"
+  cites: 24
   links:
     - name: "pdf"
       url: "https://dl.acm.org/doi/abs/10.1145/3695868"
@@ -663,6 +729,7 @@
   title: "CHGNN: A Semi-Supervised Contrastive Hypergraph Learning Network"
   authors: "Yumeng Song, Yu Gu, Tianyi Li, Jianzhong Qi, <b>Zhenghao Liu</b>, Christian S Jensen, Ge Yu"
   venue: "IEEE Transactions on Knowledge and Data Engineering (TKDE)"
+  cites: 60
   links:
     - name: "pdf"
       url: "https://ieeexplore.ieee.org/abstract/document/10478209"
@@ -673,6 +740,7 @@
   title: "Multi-Evidence based Fact Verification via A Confidential Graph Neural Network"
   authors: "Yuqing Lan, <b>Zhenghao Liu</b>#, Yu Gu#, Xiaoyuan Yi, Xiaohua Li, Liner Yang, Ge Yu"
   venue: "IEEE Transactions on Big Data (TBD)"
+  cites: 12
   links:
     - name: "pdf"
       url: "https://ieeexplore.ieee.org/abstract/document/10535226"
@@ -683,6 +751,7 @@
   title: "Self-Guide:一种基于自我规划的大语言模型推理增强方法 (Self-Guide: Enhancing LLM Reasoning Ability via Self-Plan)"
   authors: "Yibin Liu, <b>Zhenghao Liu</b>, Yukun Yan, Shi Yu, Shuo Wang, Liner Yang, Huimin Chen, Yu Gu, Ge Yu"
   venue: "CCL 2024"
+  cites: 0
   links:
     - name: "pdf"
       url: "https://aclanthology.org/2024.ccl-1.67/"
@@ -691,6 +760,7 @@
   title: "Universal Multi-Modal Retrieval: Learning A Unified Representation Space for Vision Language Retrieval"
   authors: "<b>Zhenghao Liu</b>, Chenyan Xiong, Yuanhuiyi Lv, Zhiyuan Liu, Ge Yu"
   venue: "ICLR 2023"
+  cites: 92
   links:
     - name: "pdf"
       url: "https://openreview.net/pdf?id=PQOlkgsBsik"
@@ -702,17 +772,18 @@
   title: "Text Matching Improves Sequential Recommendation by Reducing Popularity Biases"
   authors: "<b>Zhenghao Liu*#</b>, Sen Mei*, Chenyan Xiong, Xiaohua Li, Shi Yu, Zhiyuan Liu, Yu Gu, Ge Yu"
   venue: "CIKM 2023"
+  cites: 58
   links:
     - name: "pdf"
       url: "https://dl.acm.org/doi/abs/10.1145/3583780.3615077"
     - name: "codes"
       url: "https://github.com/OpenMatch/TASTE"
-  selected: true
 
 - year: 2023
   title: "OpenMatch-v2: An All-in-one Multi-Modality PLM-based Information Retrieval Toolkit"
   authors: "Shi Yu, <b>Zhenghao Liu</b>, Chenyan Xiong, Zhiyuan Liu"
   venue: "SIGIR 2023"
+  cites: 16
   links:
     - name: "pdf"
       url: "https://dl.acm.org/doi/10.1145/3539618.3591813"
@@ -723,6 +794,7 @@
   title: "Structure-Aware Language Model Pretraining Improves Dense Retrieval on Structured Data"
   authors: "Xinze Li, <b>Zhenghao Liu</b>#, Chenyan Xiong, Shi Yu, Yu Gu, Zhiyuan Liu, Ge Yu"
   venue: "ACL 2023: Findings"
+  cites: 54
   links:
     - name: "pdf"
       url: "https://aclanthology.org/2023.findings-acl.734"
@@ -733,6 +805,7 @@
   title: "Leveraging Prefix Transfer for Multi-Intent Text Revision"
   authors: "Ruining Chong, Cunliang Kong, Liu Wu, <b>Zhenghao Liu</b>, Ziye Jin, Liner Yang, Yange Fan, Hanghang Fan, Erhong Yang"
   venue: "ACL 2023"
+  cites: 11
   links:
     - name: "pdf"
       url: "https://aclanthology.org/2023.acl-short.105/"
@@ -741,6 +814,7 @@
   title: "CCL23-Eval 任务7总结报告: 汉语学习者文本纠错 (Overview of CCL23-Eval Task: Chinese Learner Text Correction)"
   authors: "Hongxiang Chang, Yang Liu, Meng Xu, Yingying Wang, Cunliang Kong, Liner Yang, Yang Erhong, Maosong Sun, Gaoqi Rao, Renfen Hu, <b>Zhenghao Liu</b>"
   venue: "CCL 2023"
+  cites: 0
   links:
     - name: "pdf"
       url: "https://aclanthology.org/2023.ccl-3.27/"
@@ -749,6 +823,7 @@
   title: "Dimension Reduction for Efficient Dense Retrieval via Conditional Autoencoder"
   authors: "<b>Zhenghao Liu</b>, Han Zhang, Chenyan Xiong, Zhiyuan Liu, Yu Gu, Xiaohua Li"
   venue: "EMNLP 2022"
+  cites: 22
   links:
     - name: "pdf"
       url: "https://arxiv.org/abs/2205.03284"
@@ -759,6 +834,7 @@
   title: "P3 Ranker: Mitigating the Gaps between Pre-training and Ranking Fine-tuning with Prompt-based Learning and Pre-finetuning"
   authors: "Xiaomeng Hu, Shi Yu, Chenyan Xiong, <b>Zhenghao Liu</b>#, Zhiyuan Liu, Ge Yu"
   venue: "SIGIR 2022"
+  cites: 19
   links:
     - name: "pdf"
       url: "https://arxiv.org/abs/2205.01886"
@@ -769,6 +845,7 @@
   title: "Neural Quality Estimation with Multiple Hypotheses for Grammatical Error Correction"
   authors: "<b>Zhenghao Liu</b>, Xiaoyuan Yi, Maosong Sun, Liner Yang, Tat-Seng Chua"
   venue: "NAACL 2021"
+  cites: 30
   links:
     - name: "pdf"
       url: "https://arxiv.org/pdf/2105.04443"
@@ -779,27 +856,30 @@
   title: "OpenMatch: An Open Source Library for Neu-IR Research"
   authors: "<b>Zhenghao Liu</b>*, Kaitao Zhang*, Chenyan Xiong, Zhiyuan Liu, Maosong Sun"
   venue: "SIGIR 2021"
+  cites: 31
   links:
     - name: "pdf"
       url: "https://arxiv.org/abs/2102.00166"
     - name: "codes"
       url: "https://github.com/thunlp/OpenMatch"
-  selected: true
 
 - year: 2021
   title: "Few-Shot Conversational Dense Retrieval"
   authors: "Shi Yu*, <b>Zhenghao Liu</b>*, Chenyan Xiong, Tao Feng, Zhiyuan Liu"
   venue: "SIGIR 2021"
+  cites: 201
   links:
     - name: "pdf"
       url: "https://arxiv.org/abs/2105.04166"
     - name: "codes"
       url: "https://github.com/thunlp/ConvDR"
+  selected: true
 
 - year: 2021
   title: "More Robust Dense Retrieval with Contrastive Dual Learning"
   authors: "Yizhi Li*, <b>Zhenghao Liu</b>*, Chenyan Xiong, Zhiyuan Liu"
   venue: "The 2021 ACM SIGIR International Conference on the Theory of Information Retrieval (ICTIR 2021)"
+  cites: 57
   links:
     - name: "pdf"
       url: "https://arxiv.org/pdf/2107.07773"
@@ -810,16 +890,19 @@
   title: "Capturing Global Informativeness in Open Domain Keyphrase Extraction"
   authors: "Si Sun*, <b>Zhenghao Liu</b>*, Chenyan Xiong, Zhiyuan Liu and Jie Bao"
   venue: "The CCF Conference on Natural Language Processing and Chinese Computing (NLPCC 2021)"
+  cites: 82
   links:
     - name: "pdf"
       url: "https://arxiv.org/pdf/2004.13639"
     - name: "codes"
       url: "https://github.com/thunlp/BERT-KPE"
+  selected: true
 
 - year: 2021
   title: "Few-Shot Text Ranking with Meta Adapted Synthetic Weak Supervision"
   authors: "Si Sun, Yingzhuo Qian, <b>Zhenghao Liu</b>, Chenyan Xiong, Kaitao Zhang, Jie Bao, Zhiyuan Liu, Paul Bennett"
   venue: "ACL 2021"
+  cites: 28
   links:
     - name: "pdf"
       url: "https://arxiv.org/abs/2012.14862"
@@ -830,6 +913,7 @@
   title: "TIAGE: A Benchmark for Topic-Shift Aware Dialog Modeling"
   authors: "Huiyuan Xie, <b>Zhenghao Liu</b>, Chenyan Xiong, Zhiyuan Liu and Ann Copestake"
   venue: "EMNLP 2021: Findings"
+  cites: 53
   links:
     - name: "pdf"
       url: "https://arxiv.org/pdf/2109.04562"
@@ -838,6 +922,7 @@
   title: "Fine-grained Fact Verification with Kernel Graph Attention Network"
   authors: "<b>Zhenghao Liu</b>, Chenyan Xiong, Maosong Sun, Zhiyuan Liu"
   venue: "ACL 2020"
+  cites: 368
   links:
     - name: "pdf"
       url: "https://www.aclweb.org/anthology/2020.acl-main.655"
@@ -849,6 +934,7 @@
   title: "Adapting Open Domain Fact Extraction and Verification to COVID-FACT through In-Domain Language Modeling"
   authors: "<b>Zhenghao Liu</b>, Chenyan Xiong, Zhuyun Dai, Si Sun, Maosong Sun, Zhiyuan Liu"
   venue: "EMNLP 2020: Findings"
+  cites: 27
   links:
     - name: "pdf"
       url: "https://www.aclweb.org/anthology/2020.findings-emnlp.216"
@@ -859,16 +945,19 @@
   title: "Grounded Conversation Generation as Guided Traverses in Commonsense Knowledge Graphs"
   authors: "Houyu Zhang*, <b>Zhenghao Liu</b>*, Chenyan Xiong, Zhiyuan Liu"
   venue: "ACL 2020"
+  cites: 199
   links:
     - name: "pdf"
       url: "https://www.aclweb.org/anthology/2020.acl-main.184"
     - name: "codes"
       url: "https://github.com/thunlp/ConceptFlow/"
+  selected: true
 
 - year: 2020
   title: "CMT in TREC-COVID Round 2: Mitigating the Generalization Gaps from Web to Special Domain Search"
   authors: "Chenyan Xiong*, <b>Zhenghao Liu</b>*, Si Sun*, Zhuyun Dai*, Kaitao Zhang*, Shi Yu*, Zhiyuan Liu, Hoifung Poon, Jianfeng Gao, Paul Bennett"
   venue: "TREC 2020"
+  cites: 16
   links:
     - name: "pdf"
       url: "https://arxiv.org/abs/2011.01580"
@@ -879,14 +968,17 @@
   title: "Text Style Transfer via Learning Style Instance Supported Latent Space"
   authors: "Xiaoyuan Yi, <b>Zhenghao Liu</b>, Wenhao Li, Maosong Sun. 2020"
   venue: "IJCAI 2019"
+  cites: 79
   links:
     - name: "pdf"
       url: "https://www.ijcai.org/Proceedings/2020/0526.pdf"
+  selected: true
 
 - year: 2020
   title: "Selective Weak Supervision for Neural Information Retrieval"
   authors: "Kaitao Zhang, Chenyan Xiong, <b>Zhenghao Liu</b>, Zhiyuan Liu"
   venue: "WebConf 2020"
+  cites: 53
   links:
     - name: "pdf"
       url: "https://dl.acm.org/doi/abs/10.1145/3366423.3380131"
@@ -897,16 +989,19 @@
   title: "Coreferential Reasoning Learning for Language Representation"
   authors: "Deming Ye, Yankai Lin, Jiaju Du, <b>Zhenghao Liu</b>, Peng Li, Maosong Sun, Zhiyuan Liu"
   venue: "EMNLP 2020"
+  cites: 240
   links:
     - name: "pdf"
       url: "https://www.aclweb.org/anthology/2020.emnlp-main.582/"
     - name: "codes"
       url: "https://github.com/thunlp/CorefBERT"
+  selected: true
 
 - year: 2019
   title: "Explore Entity Embedding Effectiveness in Entity Retrieval"
   authors: "<b>Zhenghao Liu</b>, Chenyan Xiong, Maosong Sun, Zhiyuan Liu"
   venue: "Proceedings of Chinese National Conference on Computational Linguistics (CCL 2019)"
+  cites: 7
   links:
     - name: "pdf"
       url: "https://link.springer.com/chapter/10.1007/978-3-030-32381-3_9"
@@ -917,14 +1012,17 @@
   title: "Understanding the Behaviors of BERT in Ranking"
   authors: "Yifan Qiao, Chenyan Xiong, <b>Zhenghao Liu</b>, Zhiyuan Liu"
   venue: "arXiv 2019"
+  cites: 337
   links:
     - name: "pdf"
       url: "https://arxiv.org/abs/1904.07531"
+  selected: true
 
 - year: 2019
   title: "DocRED: A Large-Scale Document-Level Relation Extraction Dataset"
   authors: "Yuan Yao, Deming Ye, Peng Li, Xu Han, Yankai Lin, <b>Zhenghao Liu</b>, Zhiyuan Liu, Lixin Huang, Jie Zhou, Maosong Sun"
   venue: "ACL 2019"
+  cites: 959
   links:
     - name: "pdf"
       url: "https://arxiv.org/abs/1906.06127"
@@ -936,6 +1034,7 @@
   title: "Entity-Duet Neural Ranking: Understanding the Role of Knowledge Graph Semantics in Neural Information Retrieval"
   authors: "<b>Zhenghao Liu</b>, Chenyan Xiong, Maosong Sun, Zhiyuan Liu"
   venue: "ACL 2018"
+  cites: 200
   links:
     - name: "pdf"
       url: "https://www.aclweb.org/anthology/P18-1223"
@@ -947,6 +1046,7 @@
   title: "Neural Parse Combination"
   authors: "Liner Yang, Maosong Sun, Jiacheng Zhang, <b>Zhenghao Liu</b>, Huanbo Luan, Yang Liu"
   venue: "Journal of Computer Science and Technology (JCST)"
+  cites: 7
   links:
     - name: "pdf"
       url: "https://link.springer.com/article/10.1007/s11390-017-1756-5"
