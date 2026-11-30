@@ -107,3 +107,140 @@ h1:before, .anchor:before {
     background-color: #00369f;
     font-size: .8em;
 }
+/* ===== Publication list ===== */
+
+.pub-yearnav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .35em;
+    margin: 1.1em 0 1.6em;
+    font-size: .9em;
+
+    a {
+        display: inline-block;
+        padding: .15em .55em;
+        border: 1px solid $border-color;
+        border-radius: 3px;
+        color: $text-color;
+        text-decoration: none;
+        transition: background-color .15s, border-color .15s;
+
+        &:visited {
+            color: $text-color;
+        }
+
+        &:hover, &:focus {
+            background: $lighter-gray;
+            border-color: $light-gray;
+            text-decoration: none;
+        }
+
+        span {
+            margin-left: .3em;
+            color: $gray;
+            font-size: .82em;
+        }
+    }
+}
+
+.pub-year {
+    margin: 1.7em 0 .5em;
+    padding-left: .55em;
+    border-left: 3px solid $link-color;
+    font-size: 1.15em;
+    letter-spacing: .04em;
+    color: $text-color;
+    scroll-margin-top: 4.5em;
+
+    &:first-of-type {
+        margin-top: .9em;
+    }
+
+    &:before {
+        content: none;
+    }
+}
+
+.pub-list {
+    list-style: none;
+    margin: 0 0 1.2em;
+    padding: 0;
+
+    > li {
+        padding: .6em 0 .55em;
+        border-bottom: 1px solid $lighter-gray;
+        line-height: 1.55;
+        font-size: .95em;
+
+        &:last-child {
+            border-bottom: 0;
+        }
+    }
+}
+
+.pub-line {
+    display: block;
+}
+
+.pub-title {
+    color: $darker-gray;
+    font-weight: 600;
+}
+
+.pub-link {
+    display: inline-block;
+    margin-left: .4em;
+    padding: 0 .32em;
+    border: 1px solid $border-color;
+    border-radius: 3px;
+    font-size: .7em;
+    letter-spacing: .04em;
+    line-height: 1.6;
+    text-transform: uppercase;
+    color: $gray;
+    text-decoration: none;
+    vertical-align: .1em;
+
+    &:visited {
+        color: $gray;
+    }
+
+    &:hover, &:focus {
+        color: $link-color;
+        border-color: $link-color;
+        text-decoration: none;
+    }
+}
+
+.pub-meta {
+    display: block;
+    margin-top: .15em;
+    font-size: .84em;
+    color: $gray;
+    line-height: 1.5;
+}
+
+.pub-authors b {
+    color: $text-color;
+}
+
+.pub-venue {
+    font-style: italic;
+
+    &:before {
+        content: "·";
+        margin: 0 .45em;
+        font-style: normal;
+        color: $light-gray;
+    }
+}
+
+.pub-back {
+    margin: 2.6em 0 1em;
+    font-size: .9em;
+
+    .pub-dot {
+        margin: 0 .6em;
+        color: $light-gray;
+    }
+}

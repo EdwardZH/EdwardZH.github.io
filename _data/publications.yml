@@ -41,6 +41,24 @@
       url: "https://github.com/NEUIR/ReAlign"
 
 - year: 2026
+  title: "Mitigating Visual Hallucinations via Evidence-Guided Multi-Image Reasoning in Visual Retrieval-Augmented Generation"
+  authors: "Yubo Sun, Chunyi Peng, Yukun Yan, Shi Yu, <b>Zhenghao Liu</b>, Sen Mei, Chi Chen, Maosong Sun"
+  venue: "MM 2026"
+  links:
+    - name: "pdf"
+      url: "https://dl.acm.org/doi/10.1145/3767308.3835581"
+    - name: "codes"
+      url: "https://github.com/OpenBMB/VisRAG"
+
+- year: 2026
+  title: "Attention Switch is All You Need: Collaborative Token and KV Compression for Long Video Inference in Hybrid MLLMs"
+  authors: "Fan Li, Yu Gu, Zhigang Wang, <b>Zhenghao Liu</b>, Fangling Leng, Xiaohua Li, Fangfang Li, Ge Yu, Yangzhao Xiang"
+  venue: "MM 2026"
+  links:
+    - name: "pdf"
+      url: "https://dl.acm.org/doi/10.1145/3767308.3836530"
+
+- year: 2026
   title: "Long-Chain Reasoning Distillation via Adaptive Prefix Alignment"
   authors: "<b>Zhenghao Liu</b>#*, Zhuoyang Wu*, Xinze Li, Yukun Yan, Shuo Wang, Zulong Chen, Yu Gu, Ge Yu, Maosong Sun"
   venue: "ACL 2026"

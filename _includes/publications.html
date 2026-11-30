@@ -3,14 +3,16 @@
   用法：
     {% include publications.html %}                  完整列表，按年份倒序
     {% include publications.html selected=true %}    仅显示 selected: true 的论文
-    {% include publications.html nav=true %}         在顶部输出年份跳转链接
+    {% include publications.html nav=true %}         顶部年份跳转 + 底部返回链接
 {%- endcomment -%}
 
 {%- assign pubs = site.data.publications -%}
 {%- assign years = pubs | map: "year" | uniq | sort | reverse -%}
 
 {%- if include.nav -%}
-<p class="pub-yearnav">Jump to: {% for y in years %}<a href="#pub-{{ y }}">{{ y }}</a>{% unless forloop.last %} &middot; {% endunless %}{% endfor %}</p>
+<nav class="pub-yearnav">
+  {%- for y in years %}{% assign c = pubs | where: "year", y %}<a href="#pub-{{ y }}">{{ y }}<span>{{ c.size }}</span></a>{% endfor -%}
+</nav>
 {%- endif -%}
 
 {%- for y in years -%}
@@ -20,11 +22,18 @@
   {%- endif -%}
   {%- if entries.size > 0 %}
 
-<h3 id="pub-{{ y }}"><strong>{{ y }}</strong></h3>
+<h3 class="pub-year" id="pub-{{ y }}">{{ y }}</h3>
 <ul class="pub-list">
   {%- for p in entries %}
-  <li>{{ p.authors }}. {{ p.title }}. <i>{{ p.venue }}</i>.{% for l in p.links %} [<a href="{{ l.url }}" target="_blank">{{ l.name }}</a>]{% endfor %}</li>
+  <li>
+    <span class="pub-line"><span class="pub-title">{{ p.title }}</span>{% for l in p.links %}<a class="pub-link" href="{{ l.url }}" target="_blank">{{ l.name }}</a>{% endfor %}</span>
+    <span class="pub-meta"><span class="pub-authors">{{ p.authors }}</span><span class="pub-venue">{{ p.venue }}</span></span>
+  </li>
   {%- endfor %}
 </ul>
   {%- endif -%}
 {%- endfor -%}
+
+{%- if include.nav %}
+<p class="pub-back"><a href="/">← Back to homepage</a><span class="pub-dot">·</span><a href="#main">↑ Back to top</a></p>
+{%- endif -%}
