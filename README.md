@@ -74,8 +74,8 @@ All papers live in `_data/publications.yml` (single source of truth). Adding or 
   selected: true      # 可选：true 时同时出现在首页"Selected Publications"（首页按 cites 倒序展示）
 ```
 
-- 首页 `_pages/about.md` 只渲染 `selected: true` 的论文，按引用数倒序（`{% include publications.html selected=true by_cites=true %}`）。
-- 首页口径：`cites >= 73`（约前 16 篇，Google Scholar 2026-11 快照）。刷新引用数时，把 Scholar 作者主页的 "Cited by" 数字同步进各条目的 `cites` 字段即可。
+- 首页 `_pages/about.md` 只渲染 `selected: true` 的论文，按年份分组（`{% include publications.html selected=true %}`）。
+- 首页口径：每个年份保留 1–3 篇当年被引最高的工作（合计 20 篇，Google Scholar 2026-11 快照）。刷新引用数时，把 Scholar 作者主页的 "Cited by" 数字同步进各条目的 `cites` 字段即可。
 - 完整列表在 `/publications/`，同样由 `{% include publications.html nav=true %}` 渲染，不需要再手改 HTML。
 - 每年更新时运行 `python3 scripts/check_acl_updates.py`，会对比 ACL Anthology 个人页面，列出尚未收录的论文并给出可直接粘贴的 YAML。
 

@@ -1,7 +1,6 @@
 # 论文数据源：修改此文件即可更新首页"精选论文"和 /publications/ 完整列表
 # 字段：year / authors / title / venue / cites（Google Scholar 引用数）/ links(name,url) / selected（是否在首页展示）
 
-
 - year: 2026
   title: "Knowledge intensive agents"
   authors: "<b>Zhenghao Liu</b>, Pengcheng Huang, Zhipeng Xu, Xinze Li, Shuliang Liu, Chunyi Peng, Haidong Xin, Yukun Yan#, Shuo Wang, Xu Han, Zhiyuan Liu#, Maosong Sun, Yu Gu, Ge Yu"
@@ -96,6 +95,7 @@
       url: "https://aclanthology.org/2026.acl-long.311/"
     - name: "codes"
       url: "https://github.com/NEUIR/Uncode"
+  selected: true
 
 - year: 2026
   title: "UNIKIE-BENCH: Benchmarking Large Multimodal Models for Key Information Extraction in Visual Documents"
@@ -362,6 +362,7 @@
       url: "https://aclanthology.org/2026.findings-eacl.12/"
     - name: "codes"
       url: "https://github.com/OpenMatch/ThinkNote"
+  selected: true
 
 - year: 2025
   title: "RankCoT: Refining Knowledge for Retrieval-Augmented Generation through Ranking Chain-of-Thoughts"
@@ -778,6 +779,7 @@
       url: "https://dl.acm.org/doi/abs/10.1145/3583780.3615077"
     - name: "codes"
       url: "https://github.com/OpenMatch/TASTE"
+  selected: true
 
 - year: 2023
   title: "OpenMatch-v2: An All-in-one Multi-Modality PLM-based Information Retrieval Toolkit"
@@ -829,6 +831,7 @@
       url: "https://arxiv.org/abs/2205.03284"
     - name: "codes"
       url: "https://github.com/NEUIR/ConAE"
+  selected: true
 
 - year: 2022
   title: "P3 Ranker: Mitigating the Gaps between Pre-training and Ranking Fine-tuning with Prompt-based Learning and Pre-finetuning"
@@ -972,7 +975,6 @@
   links:
     - name: "pdf"
       url: "https://www.ijcai.org/Proceedings/2020/0526.pdf"
-  selected: true
 
 - year: 2020
   title: "Selective Weak Supervision for Neural Information Retrieval"
@@ -1050,3 +1052,4 @@
   links:
     - name: "pdf"
       url: "https://link.springer.com/article/10.1007/s11390-017-1756-5"
+  selected: true
