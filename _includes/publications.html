@@ -1,0 +1,30 @@
+{%- comment -%}
+  论文列表渲染器，数据来自 _data/publications.yml
+  用法：
+    {% include publications.html %}                  完整列表，按年份倒序
+    {% include publications.html selected=true %}    仅显示 selected: true 的论文
+    {% include publications.html nav=true %}         在顶部输出年份跳转链接
+{%- endcomment -%}
+
+{%- assign pubs = site.data.publications -%}
+{%- assign years = pubs | map: "year" | uniq | sort | reverse -%}
+
+{%- if include.nav -%}
+<p class="pub-yearnav">Jump to: {% for y in years %}<a href="#pub-{{ y }}">{{ y }}</a>{% unless forloop.last %} &middot; {% endunless %}{% endfor %}</p>
+{%- endif -%}
+
+{%- for y in years -%}
+  {%- assign entries = pubs | where: "year", y -%}
+  {%- if include.selected -%}
+    {%- assign entries = entries | where: "selected", true -%}
+  {%- endif -%}
+  {%- if entries.size > 0 %}
+
+<h3 id="pub-{{ y }}"><strong>{{ y }}</strong></h3>
+<ul class="pub-list">
+  {%- for p in entries %}
+  <li>{{ p.authors }}. {{ p.title }}. <i>{{ p.venue }}</i>.{% for l in p.links %} [<a href="{{ l.url }}" target="_blank">{{ l.name }}</a>]{% endfor %}</li>
+  {%- endfor %}
+</ul>
+  {%- endif -%}
+{%- endfor -%}

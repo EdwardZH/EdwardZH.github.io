@@ -56,6 +56,27 @@ Some examples:
         > A: Enter your google scholar homepage and click the paper name. Then you can see the paper ID from `citation_for_view=XXXX`, where `XXXX` is the required paper ID.
 1. Your page will be published at `https://USERNAME.github.io`.
 
+## Publication List Maintenance
+
+All papers live in `_data/publications.yml` (single source of truth). Adding or reordering a paper only needs one edit:
+
+```yaml
+- year: 2026
+  title: "Paper Title"
+  authors: "First Author, <b>Zhenghao Liu</b>#, Last Author"   # bold self, * equal contribution, # corresponding author
+  venue: "ACL 2026"
+  links:
+    - name: "pdf"
+      url: "https://aclanthology.org/2026.acl-long.xxx/"
+    - name: "codes"
+      url: "https://github.com/NEUIR/repo"
+  selected: true      # 可选：true 时同时出现在首页"Selected Publications"
+```
+
+- 首页 `_pages/about.md` 只渲染 `selected: true` 的论文（`{% include publications.html selected=true %}`）。
+- 完整列表在 `/publications/`，同样由 `{% include publications.html nav=true %}` 渲染，不需要再手改 HTML。
+- 每年更新时运行 `python3 scripts/check_acl_updates.py`，会对比 ACL Anthology 个人页面，列出尚未收录的论文并给出可直接粘贴的 YAML。
+
 ## Debug Locally
 
 1. Clone your REPO to local using `git clone`.

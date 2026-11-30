@@ -6,13 +6,14 @@ main:
   - title: "News"
     url: "/#-news"
 
-  - title: "Educations"
-    url: "/#-educations"
+  - title: "Education"
+    url: "/#-education-and-employment-history"
+
+  - title: "Publications"
+    url: "/publications/"
+
+  - title: "Invited Talks"
+    url: "/#-invited-talks"
 
   - title: "Academic Services"
     url: "/#-academic-services"
-
-  - title: "Publications"
-    url: "/#-publications"
-
-
