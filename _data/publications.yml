@@ -387,6 +387,17 @@
       url: "https://github.com/OpenMatch/ThinkNote"
   selected: true
 
+- year: 2026
+  title: "Teaching LLMs to Learn Tool Trialing and Execution through Environment Interaction"
+  authors: "Xingjie Gao, Pengcheng Huang, <b>Zhenghao Liu</b>, Yukun Yan, Shuo Wang, Zulong Chen, Chen Qian, Ge Yu, Yu Gu"
+  venue: "NLPCC 2026"
+  cites: 0
+  links:
+    - name: "pdf"
+      url: "https://arxiv.org/abs/2601.12762"
+    - name: "codes"
+      url: "https://github.com/NEUIR/ToolMaster"
+
 - year: 2025
   title: "RankCoT: Refining Knowledge for Retrieval-Augmented Generation through Ranking Chain-of-Thoughts"
   authors: "Mingyan Wu, <b>Zhenghao Liu</b>#, Yukun Yan#, Xinze Li, Shi Yu, Zheni Zeng, Yu Gu, Ge Yu"
