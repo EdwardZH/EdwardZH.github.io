@@ -933,7 +933,6 @@
       url: "https://arxiv.org/pdf/2004.13639"
     - name: "codes"
       url: "https://github.com/thunlp/BERT-KPE"
-  selected: true
 
 - year: 2021
   title: "Few-Shot Text Ranking with Meta Adapted Synthetic Weak Supervision"
