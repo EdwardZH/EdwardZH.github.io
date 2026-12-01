@@ -389,7 +389,7 @@
 
 - year: 2026
   title: "Teaching LLMs to Learn Tool Trialing and Execution through Environment Interaction"
-  authors: "Xingjie Gao, Pengcheng Huang, <b>Zhenghao Liu</b>, Yukun Yan, Shuo Wang, Zulong Chen, Chen Qian, Ge Yu, Yu Gu"
+  authors: "Xingjie Gao, Pengcheng Huang, <b>Zhenghao Liu</b>#, Yukun Yan, Shuo Wang, Zulong Chen, Chen Qian, Ge Yu, Yu Gu"
   venue: "NLPCC 2026"
   cites: 0
   links:
