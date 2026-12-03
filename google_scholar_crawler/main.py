@@ -183,7 +183,7 @@ def main():
         os.makedirs(os.path.dirname(SITE_DATA), exist_ok=True)
         with open(SITE_DATA, "w", encoding="utf-8") as handle:
             handle.write(
-                "# 首页顶部的学术指标。google_scholar_crawler 每天自动改写这个文件；\n"
+                "# 首页顶部的学术指标。google_scholar_crawler 定时改写这个文件；\n"
                 "# 页面若拿不到线上 JSON，就用这里的数字兜底。\n"
                 f"citations: {metrics['citedby']}\n"
                 f"hindex: {metrics['hindex']}\n"
