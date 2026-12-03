@@ -62,12 +62,13 @@
 
     var pairs = { citedby: data.citedby, hindex: data.hindex, i10index: data.i10index };
     Object.keys(pairs).forEach(function (key) {
-      var node = document.querySelector('[data-gs="' + key + '"]');
       var text = fmt(pairs[key]);
-      if (node && text) {
+      if (!text) return;
+      // 同一个指标可能在首屏和正文里各出现一次，两处都要跟着线上数据走
+      document.querySelectorAll('[data-gs="' + key + '"]').forEach(function (node) {
         node.dataset.animating = '0';
         node.textContent = text;
-      }
+      });
     });
     if (stamp && data.updated && remoteStamp) {
       stamp.textContent = niceDate(data.updated);
@@ -168,12 +169,16 @@
 
   // 先把服务端渲染的原始数字统一成带千分位的格式，再决定要不要用线上数据覆盖。
   ['citedby', 'hindex', 'i10index'].forEach(function (key) {
-    var node = document.querySelector('[data-gs="' + key + '"]');
-    if (!node) return;
-    var target = Number(String(node.textContent).replace(/,/g, ''));
+    var nodes = document.querySelectorAll('[data-gs="' + key + '"]');
+    if (!nodes.length) return;
+    var target = Number(String(nodes[0].textContent).replace(/,/g, ''));
     if (!isFinite(target) || target <= 0) return;
-    node.textContent = '0';
-    countUp(node, target);
+    nodes.forEach(function (node) { node.textContent = '0'; });
+    countUp(nodes[0], target);
+    // 除首个节点外的位置直接落定，避免两处同时滚动显得跳
+    Array.prototype.slice.call(nodes, 1).forEach(function (node) {
+      node.textContent = target.toLocaleString('en-US');
+    });
   });
 
   var initialStamp = document.querySelector('[data-gs="updated"]');
