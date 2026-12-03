@@ -28,8 +28,23 @@ jobs:
       - name: Fetch metrics
         env:
           GOOGLE_SCHOLAR_ID: ${{ secrets.GOOGLE_SCHOLAR_ID || '4vrZRk0AAAAJ' }}
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
           WRITE_SITE_DATA: '1'
         run: python3 google_scholar_crawler/main.py
+
+      - name: Report refresh status
+        if: always()
+        run: |
+          if [ -f google_scholar_crawler/results/gs_data.json ]; then
+            echo "### 学术指标已刷新" >> "$GITHUB_STEP_SUMMARY"
+            echo '```json' >> "$GITHUB_STEP_SUMMARY"
+            cat google_scholar_crawler/results/gs_data.json >> "$GITHUB_STEP_SUMMARY"
+            echo '```' >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "### 学术指标未刷新" >> "$GITHUB_STEP_SUMMARY"
+            echo "Google Scholar 本次不可达，站点沿用上一次的数字。" >> "$GITHUB_STEP_SUMMARY"
+            echo "在仓库 Secrets 里配置 SERPAPI_KEY 后即可通过 SerpAPI 稳定抓取。" >> "$GITHUB_STEP_SUMMARY"
+          fi
 
       - name: Commit refreshed numbers to main
         run: |

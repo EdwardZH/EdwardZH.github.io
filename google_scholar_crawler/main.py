@@ -9,6 +9,10 @@ Writes three files under google_scholar_crawler/results/:
 Set WRITE_SITE_DATA=1 to also refresh _data/scholar.yml and append today's point
 to assets/data/scholar_history.json (the sparkline on the homepage).
 
+If SERPAPI_KEY is set the metrics come from SerpAPI's google_scholar_author
+engine; otherwise the script scrapes the profile page directly. SerpAPI is the
+reliable path, because Google blocks both datacenter and mainland networks.
+
 When Scholar cannot be read the script prints a ::warning:: and still exits 0, so
 the scheduled job keeps yesterday's numbers instead of turning red every day.
 """
@@ -20,10 +24,13 @@ import re
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 
 SCHOLAR_ID = os.environ.get("GOOGLE_SCHOLAR_ID", "4vrZRk0AAAAJ")
+SERPAPI_KEY = os.environ.get("SERPAPI_KEY", "").strip()
+SERPAPI_URL = "https://serpapi.com/search.json"
 HEADERS = {
     "User-Agent": (
         "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
@@ -106,9 +113,52 @@ def parse_metrics(html):
     }
 
 
+def parse_serpapi(payload):
+    """SerpAPI google_scholar_author: cited_by.table 依次是 citations / h_index / i10_index。"""
+    table = (payload.get("cited_by") or {}).get("table") or []
+    if len(table) < 3:
+        raise RuntimeError(f"unexpected SerpAPI payload: {str(payload)[:200]}")
+
+    def all_time(entry, key):
+        value = (entry.get(key) or {}).get("all")
+        if value is None:
+            raise RuntimeError(f"missing {key}.all in SerpAPI payload")
+        return int(str(value).replace(",", ""))
+
+    author = payload.get("author") or {}
+    return {
+        "name": author.get("name") or "Zhenghao Liu",
+        "affiliation": author.get("affiliations") or "Northeastern University",
+        "citedby": all_time(table[0], "citations"),
+        "hindex": all_time(table[1], "h_index"),
+        "i10index": all_time(table[2], "i10_index"),
+    }
+
+
+def fetch_via_serpapi():
+    query = urllib.parse.urlencode(
+        {
+            "engine": "google_scholar_author",
+            "author_id": SCHOLAR_ID,
+            "hl": "en",
+            "api_key": SERPAPI_KEY,
+        }
+    )
+    body = fetch(f"{SERPAPI_URL}?{query}")
+    payload = json.loads(body)
+    if payload.get("error"):
+        raise RuntimeError(f"SerpAPI: {payload['error']}")
+    return parse_serpapi(payload)
+
+
 def main():
-    html = fetch(f"https://scholar.google.com/citations?user={SCHOLAR_ID}&hl=en&cstart=0&pagesize=100")
-    metrics = parse_metrics(html)
+    if SERPAPI_KEY:
+        metrics = fetch_via_serpapi()
+        source = "SerpAPI"
+    else:
+        html = fetch(f"https://scholar.google.com/citations?user={SCHOLAR_ID}&hl=en&cstart=0&pagesize=100")
+        metrics = parse_metrics(html)
+        source = "scholar.google.com"
     now = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
 
     payload = {
@@ -144,7 +194,7 @@ def main():
 
     print(
         f"{metrics['name']}: {metrics['citedby']} citations, "
-        f"h-index {metrics['hindex']}, i10 {metrics['i10index']} ({now})"
+        f"h-index {metrics['hindex']}, i10 {metrics['i10index']} ({now}, via {source})"
     )
     return 0
 
