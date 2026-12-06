@@ -71,6 +71,7 @@
 .profile_box{
   @include breakpoint($large) {
     display: block;
+    text-align: center;
   }
   display: flex;
   justify-content: flex-start;
@@ -85,10 +86,12 @@
   height: 76px;
   overflow: hidden;
   border-radius: 50%;
+  margin: 0 auto;
 
   @include breakpoint($large) {
     width: 175px;
     height: 175px;
+    margin: 0 auto 1.1rem;
     box-shadow: 0 0 0 1px $border-color, 0 12px 26px -20px rgba(15, 23, 42, .55);
   }
 
@@ -196,11 +199,12 @@
   @include breakpoint($large) {
     display: block;
     position: relative;
-    margin: 0;
+    margin: 1.1rem 0 0;
     padding: 0;
     border: 0;
     background: transparent;
     box-shadow: none;
+    text-align: left;
   }
 
   &:before {
@@ -243,13 +247,28 @@
 
   a {
     display: block;
-    margin-bottom: 5px;
+    margin-bottom: 10px;
     padding-right: 5px;
     padding-top: 2px;
     padding-bottom: 2px;
     color: inherit;
     font-size: $type-size-5;
     text-decoration: none;
+
+    @include breakpoint($large) {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      gap: .55rem;
+      margin-bottom: 12px;
+      line-height: 1.4;
+
+      i {
+        width: 1.2em;
+        text-align: center;
+        flex: none;
+      }
+    }
 
     &:hover {
       text-decoration: underline;
