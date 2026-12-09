@@ -24,6 +24,15 @@
       url: "https://github.com/Eioss/CC-OCR-V2"
 
 - year: 2026
+  title: "SEEK: Steering LLM Reasoning for RAG via Internal Reasoning Sketches"
+  authors: "Xinze Li, Yuqing Lan, <b>Zhenghao Liu</b>#, Haidong Xin, Yukun Yan#, Shuo Wang, Zheni Zeng, Sen Mei, Ge Yu, Maosong Sun"
+  venue: "Frontiers of Computer Science (FCS)"
+  cites: 0
+  links:
+    - name: "pdf"
+      url: "https://arxiv.org/abs/2601.09402"
+
+- year: 2026
   title: "Knowledge intensive agents"
   authors: "<b>Zhenghao Liu</b>, Pengcheng Huang, Zhipeng Xu, Xinze Li, Shuliang Liu, Chunyi Peng, Haidong Xin, Yukun Yan#, Shuo Wang, Xu Han, Zhiyuan Liu#, Maosong Sun, Yu Gu, Ge Yu"
   venue: "AI Open"
